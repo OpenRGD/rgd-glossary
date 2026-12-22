@@ -1,0 +1,2910 @@
+{
+  "receipt": {
+    "milestone": "GLOSSARY-01C",
+    "review_date": "2026-12-22",
+    "base_commit": "f855eb0f4cdcc95892e2613be58a4896046118da",
+    "baseline_manifest_sha256": "bdbe2d5c6b959662b3c39a7f5135ed4cb000ad13d74708cc47115d3ae43f52c1",
+    "status": "editorial_candidate",
+    "publication_authorized": false,
+    "source_access_counts": {
+      "direct": 47,
+      "primary_index": 2,
+      "secondary_index": 1
+    },
+    "term_disposition_counts": {
+      "retain_candidate": 67,
+      "refine_candidate": 27,
+      "hold_for_evidence": 6
+    },
+    "candidate_edges": 13,
+    "approved_edges": 0,
+    "human_approved_terms": 0,
+    "limitations": [
+      "Source identity and metadata/excerpt-level review only. No full-paper review or independent reviewer sign-off.",
+      "Dates and versions reflect observed metadata; unknown fields remain null. ArXiv version is not a peer-review assertion.",
+      "Rights and publication decisions remain pending. Bibliographic metadata and original commentary only; no paper full text reproduced.",
+      "Canonical routes are proposals except observed VLA destination; no routing or SEO changes."
+    ]
+  },
+  "sources": [
+    {
+      "id": "R001",
+      "original_label": "Lynch & Park · Modern Robotics, chapters 2–13",
+      "original_url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
+      "observed_title": "Modern Robotics — book video supplements",
+      "observed_lead_author_or_publisher": "Kevin M. Lynch and Frank C. Park",
+      "observed_date": "2017",
+      "date_precision": "year",
+      "date_meaning": "observed_post_year",
+      "observed_version": null,
+      "source_kind": "book_companion",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://modernrobotics.northwestern.edu/nu-gm-book-resource/"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Chapter index; book publisher Cambridge University Press; individual chapter/section citations need pinning."
+    },
+    {
+      "id": "R002",
+      "original_label": "The MIT Humanoid Robot",
+      "original_url": "https://arxiv.org/abs/2104.09025",
+      "observed_title": "The MIT Humanoid Robot: Design, Motion Planning, and Control For Acrobatic Behaviors",
+      "observed_lead_author_or_publisher": "Matthew Chignoli",
+      "observed_date": "2021-04-19",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2104.09025"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Hardware/control example, not a normative hardware vocabulary."
+    },
+    {
+      "id": "R003",
+      "original_label": "Tedrake · Underactuated Robotics",
+      "original_url": "https://underactuated.mit.edu/",
+      "observed_title": "Underactuated Robotics",
+      "observed_lead_author_or_publisher": "Russ Tedrake",
+      "observed_date": "2024",
+      "date_precision": "year",
+      "date_meaning": "observed_copyright_year",
+      "observed_version": null,
+      "source_kind": "course_notes",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://underactuated.mit.edu/"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Course index and copyright year observed; evolving notes, not a fixed edition."
+    },
+    {
+      "id": "R004",
+      "original_label": "Tedrake · Output Feedback",
+      "original_url": "https://underactuated.mit.edu/output_feedback.html",
+      "observed_title": "Output Feedback (aka Pixels-to-Torques)",
+      "observed_lead_author_or_publisher": "Russ Tedrake",
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": null,
+      "source_kind": "course_notes",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://underactuated.mit.edu/output_feedback.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Chapter 15; output feedback and measurement models."
+    },
+    {
+      "id": "R005",
+      "original_label": "Tedrake · Manipulator Control",
+      "original_url": "https://manipulation.csail.mit.edu/force.html",
+      "observed_title": "Manipulator Control",
+      "observed_lead_author_or_publisher": "Russ Tedrake",
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": null,
+      "source_kind": "course_notes",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://manipulation.csail.mit.edu/force.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Chapter 8; contact and force-control context; evolving notes."
+    },
+    {
+      "id": "R006",
+      "original_label": "Nonlinear Model Predictive Control for Robust Bipedal Locomotion",
+      "original_url": "https://arxiv.org/abs/1902.06770",
+      "observed_title": "Nonlinear Model Predictive Control for Robust Bipedal Locomotion: Exploring Angular Momentum and CoM Height Changes",
+      "observed_lead_author_or_publisher": "Jiatao Ding",
+      "observed_date": "2019-02-18",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v2",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/1902.06770"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Bipedal example; model assumptions matter."
+    },
+    {
+      "id": "R007",
+      "original_label": "Humanoid Locomotion and Manipulation",
+      "original_url": "https://arxiv.org/abs/2501.02116",
+      "observed_title": "Humanoid Locomotion and Manipulation: Current Progress and Challenges in Control, Planning, and Learning",
+      "observed_lead_author_or_publisher": "Zhaoyuan Gu",
+      "observed_date": "2025-01-03",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v2",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2501.02116"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Survey; distinguish its taxonomy from general definitions."
+    },
+    {
+      "id": "R008",
+      "original_label": "Very High Frequency Interpolation for Direct Torque Control",
+      "original_url": "https://arxiv.org/abs/2509.24175",
+      "observed_title": "Very High Frequency Interpolation for Direct Torque Control",
+      "observed_lead_author_or_publisher": "Rafael Kourdis",
+      "observed_date": "2025-09-29",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2509.24175"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Specific high-frequency controller; not a universal definition of control frequency."
+    },
+    {
+      "id": "R009",
+      "original_label": "Body Models in Humans and Robots",
+      "original_url": "https://arxiv.org/abs/2201.08319",
+      "observed_title": "Body Models in Humans and Robots",
+      "observed_lead_author_or_publisher": "Matej Hoffmann and Matthew R. Longo",
+      "observed_date": "2022-01-20",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2201.08319"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Comparative context; distinguish body models and sensor measurements."
+    },
+    {
+      "id": "R010",
+      "original_label": "Body schema or the body as its own best model",
+      "original_url": "https://arxiv.org/abs/2206.02438",
+      "observed_title": "Body schema or the body as its own best model",
+      "observed_lead_author_or_publisher": "Matej Hoffmann",
+      "observed_date": "2022-06-06",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2206.02438"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Explicit representation is a modeling assumption; contrast embodied alternatives."
+    },
+    {
+      "id": "R011",
+      "original_label": "Tedrake · Robotic Manipulation",
+      "original_url": "https://manipulation.csail.mit.edu/",
+      "observed_title": "Robotic Manipulation",
+      "observed_lead_author_or_publisher": "Russ Tedrake",
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": null,
+      "source_kind": "course_notes",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://manipulation.csail.mit.edu/"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Course index; locate specific sections for individual assertions."
+    },
+    {
+      "id": "R012",
+      "original_label": "ROS · robot_localization state estimation",
+      "original_url": "https://docs.ros.org/en/lunar/api/robot_localization/html/_downloads/robot_localization_ias13_revised.pdf",
+      "observed_title": "A Generalized Extended Kalman Filter Implementation for the Robot Operating System",
+      "observed_lead_author_or_publisher": "Thomas Moore and Daniel Stouch",
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": null,
+      "source_kind": "paper",
+      "access_status": "primary_index",
+      "evidence_urls": [
+        "https://docs.ros.org/en/lunar/api/robot_localization/html/_downloads/robot_localization_ias13_revised.pdf",
+        "https://docs.ros.org/kinetic/api/robot_localization/html/_downloads/robot_localization_ias13_revised.pdf#page=1",
+        "https://docs.ros.org/en/lunar/api/robot_localization/html/_downloads/robot_localization_ias13_revised.pdf#page=2"
+      ],
+      "inspection_scope": "indexed_metadata_or_excerpt_only",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Original lunar PDF denied access; indexed primary ROS copy supports identity and EKF context, not full-text verification."
+    },
+    {
+      "id": "R013",
+      "original_label": "Introduction to Robotics and Perception · Localization",
+      "original_url": "https://www.roboticsbook.org/S44_logistics_perception.html",
+      "observed_title": "Introduction to Robotics and Perception — 4.4. Localization",
+      "observed_lead_author_or_publisher": null,
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": null,
+      "source_kind": "textbook_chapter",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://www.roboticsbook.org/S44_logistics_perception.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Localization chapter; check exact estimator assumptions and bibliographic edition."
+    },
+    {
+      "id": "R014",
+      "original_label": "Introduction to Robotics and Perception · SLAM",
+      "original_url": "https://www.roboticsbook.org/S64_driving_perception.html",
+      "observed_title": "Introduction to Robotics and Perception — 6.4. SLAM",
+      "observed_lead_author_or_publisher": null,
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": null,
+      "source_kind": "textbook_chapter",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://www.roboticsbook.org/S64_driving_perception.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "SLAM chapter; pin exact text/version where used."
+    },
+    {
+      "id": "R015",
+      "original_label": "Partially Observable Markov Decision Processes in Robotics",
+      "original_url": "https://arxiv.org/abs/2209.10342",
+      "observed_title": "Partially Observable Markov Decision Processes in Robotics: A Survey",
+      "observed_lead_author_or_publisher": "Mikko Lauri",
+      "observed_date": "2022-09-21",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2209.10342"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Survey; formal belief and POMDP definitions need section pointers."
+    },
+    {
+      "id": "R016",
+      "original_label": "OpenCV · Camera Calibration",
+      "original_url": "https://docs.opencv.org/4.13.0/dc/dbb/tutorial_py_calibration.html",
+      "observed_title": "Camera Calibration",
+      "observed_lead_author_or_publisher": "OpenCV",
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": "4.13.0",
+      "source_kind": "technical_documentation",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://docs.opencv.org/4.13.0/dc/dbb/tutorial_py_calibration.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Intrinsic/extrinsic parameters and distortion in OpenCV tutorial."
+    },
+    {
+      "id": "R017",
+      "original_label": "OpenCV · Depth Map from Stereo Images",
+      "original_url": "https://docs.opencv.org/4.5.3/dd/d53/tutorial_py_depthmap.html",
+      "observed_title": "Depth Map from Stereo Images",
+      "observed_lead_author_or_publisher": "OpenCV",
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": "4.5.3",
+      "source_kind": "technical_documentation",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://docs.opencv.org/4.5.3/dd/d53/tutorial_py_depthmap.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Rectified stereo example; specify coordinate and depth convention."
+    },
+    {
+      "id": "R018",
+      "original_label": "Open3D · Global registration",
+      "original_url": "https://www.open3d.org/docs/latest/tutorial/pipelines/global_registration.html",
+      "observed_title": "Global registration",
+      "observed_lead_author_or_publisher": "Open3D",
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": "d40a92d",
+      "source_kind": "technical_documentation",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://www.open3d.org/docs/latest/tutorial/pipelines/global_registration.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Point-cloud registration tutorial; observed documentation revision, not a general standard."
+    },
+    {
+      "id": "R019",
+      "original_label": "OA-NBV · Occlusion-Aware Next-Best-View Planning",
+      "original_url": "https://arxiv.org/abs/2603.11072",
+      "observed_title": "OA-NBV: Occlusion-Aware Next-Best-View Planning for Human-Centered Active Perception on Mobile Robots",
+      "observed_lead_author_or_publisher": "Boxun Hu",
+      "observed_date": "2026-03-10",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v2",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2603.11072"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Application-specific viewpoint planning; definition not a universal optimization objective."
+    },
+    {
+      "id": "R020",
+      "original_label": "Actively Mapping Industrial Structures",
+      "original_url": "https://arxiv.org/abs/2002.09710",
+      "observed_title": "Actively Mapping Industrial Structures with Information Gain-Based Planning on a Quadruped Robot",
+      "observed_lead_author_or_publisher": "Yiduo Wang",
+      "observed_date": "2020-02-22",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2002.09710"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Application of information gain; not a general active-perception standard."
+    },
+    {
+      "id": "R021",
+      "original_label": "MoveIt · Motion Planning",
+      "original_url": "https://moveit.picknik.ai/main/doc/concepts/motion_planning.html",
+      "observed_title": "Motion Planning",
+      "observed_lead_author_or_publisher": "MoveIt",
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": "Rolling",
+      "source_kind": "technical_documentation",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://moveit.picknik.ai/main/doc/concepts/motion_planning.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Planning request, collision checks and constraints; version is mutable."
+    },
+    {
+      "id": "R022",
+      "original_label": "LocoManiLab",
+      "original_url": "https://arxiv.org/abs/2610.30876",
+      "observed_title": "LocoManiLab: A Unified Testbed for Data, Policies, Controllers, and Deployment in Humanoid Loco-Manipulation",
+      "observed_lead_author_or_publisher": "Dewei Wang",
+      "observed_date": "2026-10-22",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v4",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.30876"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Testbed and task scope; results are author-reported."
+    },
+    {
+      "id": "R023",
+      "original_label": "FORTE · Tactile Force and Slip Sensing",
+      "original_url": "https://arxiv.org/abs/2506.18960",
+      "observed_title": "FORTE: Tactile Force and Slip Sensing on Compliant Fingers for Delicate Manipulation",
+      "observed_lead_author_or_publisher": "Siqi Shang",
+      "observed_date": "2025-06-23",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v3",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2506.18960"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Specific force and slip sensor system; not general performance guarantee."
+    },
+    {
+      "id": "R024",
+      "original_label": "In-Hand Object-Dynamics Inference using Tactile Fingertips",
+      "original_url": "https://arxiv.org/abs/2003.13165",
+      "observed_title": "In-Hand Object-Dynamics Inference using Tactile Fingertips",
+      "observed_lead_author_or_publisher": "Balakumar Sundaralingam",
+      "observed_date": "2020-03-30",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v2",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2003.13165"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "ArXiv comments indicate IEEE T-RO acceptance; publisher version not checked."
+    },
+    {
+      "id": "R025",
+      "original_label": "ForceLab",
+      "original_url": "https://arxiv.org/abs/2612.28978",
+      "observed_title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+      "observed_lead_author_or_publisher": "Linqi Han",
+      "observed_date": "2026-12-17",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.28978"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Very recent benchmark-specific usage; insufficient by itself for established terminology."
+    },
+    {
+      "id": "R026",
+      "original_label": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+      "original_url": "https://arxiv.org/abs/2304.13705",
+      "observed_title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+      "observed_lead_author_or_publisher": "Tony Z. Zhao",
+      "observed_date": "2023-04-23",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2304.13705"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "ACT and demonstrations; distinguish action sequence prediction from execution schedule."
+    },
+    {
+      "id": "R027",
+      "original_label": "OpenAI · Key Concepts in RL",
+      "original_url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "observed_title": "Part 1: Key Concepts in RL",
+      "observed_lead_author_or_publisher": "OpenAI",
+      "observed_date": null,
+      "date_precision": null,
+      "date_meaning": null,
+      "observed_version": null,
+      "source_kind": "technical_documentation",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Educational formalism and terminology; verify state versus observation and return convention."
+    },
+    {
+      "id": "R028",
+      "original_label": "Human-in-the-Loop Imitation Learning using Remote Teleoperation",
+      "original_url": "https://arxiv.org/abs/2012.06733",
+      "observed_title": "Human-in-the-Loop Imitation Learning using Remote Teleoperation",
+      "observed_lead_author_or_publisher": "Ajay Mandlekar",
+      "observed_date": "2020-12-12",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2012.06733"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Specific intervention-based imitation learning system."
+    },
+    {
+      "id": "R029",
+      "original_label": "How Generalizable Is My Behavior Cloning Policy?",
+      "original_url": "https://arxiv.org/abs/2405.05439",
+      "observed_title": "How Generalizable Is My Behavior Cloning Policy? A Statistical Approach to Trustworthy Performance Evaluation",
+      "observed_lead_author_or_publisher": "Joseph A. Vincent",
+      "observed_date": "2024-05-08",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v2",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2405.05439"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Statistical evaluation of BC; not a universal BC specification."
+    },
+    {
+      "id": "R030",
+      "original_label": "Diffusion Policy",
+      "original_url": "https://arxiv.org/abs/2303.04137",
+      "observed_title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+      "observed_lead_author_or_publisher": "Cheng Chi",
+      "observed_date": "2023-03-07",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v5",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2303.04137"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Conditional action diffusion; avoid universal claims about all diffusion implementations."
+    },
+    {
+      "id": "R031",
+      "original_label": "A Survey of Embodied AI",
+      "original_url": "https://arxiv.org/abs/2103.04918",
+      "observed_title": "A Survey of Embodied AI: From Simulators to Research Tasks",
+      "observed_lead_author_or_publisher": "Jiafei Duan",
+      "observed_date": "2021-03-08",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v8",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2103.04918"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Survey of embodied research; not a claim that physical robots are required."
+    },
+    {
+      "id": "R032",
+      "original_label": "OpenVLA",
+      "original_url": "https://arxiv.org/abs/2406.09246",
+      "observed_title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "observed_lead_author_or_publisher": "Moo Jin Kim",
+      "observed_date": "2024-06-13",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v3",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2406.09246"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Representative architecture, not definition of all VLAs."
+    },
+    {
+      "id": "R033",
+      "original_label": "World Models",
+      "original_url": "https://arxiv.org/abs/1803.10122",
+      "observed_title": "World Models",
+      "observed_lead_author_or_publisher": "David Ha and Jürgen Schmidhuber",
+      "observed_date": "2018-03-27",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v4",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/1803.10122"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Historical generative environment modeling example; broader modern scope."
+    },
+    {
+      "id": "R034",
+      "original_label": "World Action Models · The Next Frontier in Embodied AI",
+      "original_url": "https://arxiv.org/abs/2605.12090",
+      "observed_title": "World Action Models: The Next Frontier in Embodied AI",
+      "observed_lead_author_or_publisher": "Siyin Wang",
+      "observed_date": "2026-05-12",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2605.12090"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Emerging proposed taxonomy including cascaded and joint WAMs."
+    },
+    {
+      "id": "R035",
+      "original_label": "WAMology",
+      "original_url": "https://arxiv.org/abs/2612.29375",
+      "observed_title": "WAMology: What Matters in World Action Modeling",
+      "observed_lead_author_or_publisher": "Elie Aljalbout",
+      "observed_date": "2026-12-17",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.29375"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Very recent empirical preprint record; distinguish prediction loss, conditioning and action performance."
+    },
+    {
+      "id": "R036",
+      "original_label": "FutureDuet",
+      "original_url": "https://arxiv.org/abs/2609.34362",
+      "observed_title": "FutureDuet: Decoupling Observation Access from Future Supervision in World Action Models",
+      "observed_lead_author_or_publisher": null,
+      "observed_date": "2026-09-28",
+      "date_precision": "day",
+      "date_meaning": "index_creation_date",
+      "observed_version": null,
+      "source_kind": "arxiv_record",
+      "access_status": "secondary_index",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.34362",
+        "https://www.scienceopen.com/document?vid=7808d470-4831-4c86-aecf-fb0501197a83",
+        "https://1723578110.github.io/futureduet-web/"
+      ],
+      "inspection_scope": "indexed_metadata_or_excerpt_only",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Original arXiv and author project URL unavailable; ScienceOpen record matches ID; version and authors not directly confirmed."
+    },
+    {
+      "id": "R037",
+      "original_label": "Can Action-Free Vision Mislead World-Action Models?",
+      "original_url": "https://arxiv.org/abs/2612.30659",
+      "observed_title": "Can Action-Free Vision Mislead World-Action Models?",
+      "observed_lead_author_or_publisher": "Zihang Lyu",
+      "observed_date": "2026-12-18",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": null,
+      "source_kind": "arxiv_record",
+      "access_status": "primary_index",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.30659",
+        "https://papers.cool/arxiv/2612.30659"
+      ],
+      "inspection_scope": "indexed_metadata_or_excerpt_only",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Primary arXiv search metadata and secondary index corroborate identity; original landing and versioned URL unavailable."
+    },
+    {
+      "id": "R038",
+      "original_label": "Phillip Isola · Robot-Use Agents",
+      "original_url": "https://web.mit.edu/phillipi/www/writing/robot-use-agents.html",
+      "observed_title": "Robot-Use Agents",
+      "observed_lead_author_or_publisher": "Phillip Isola",
+      "observed_date": "2026-09-07",
+      "date_precision": "day",
+      "date_meaning": "reported_publication_date",
+      "observed_version": null,
+      "source_kind": "author_essay",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://web.mit.edu/phillipi/www/writing/robot-use-agents.html"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Author perspective, not a peer-reviewed consensus definition."
+    },
+    {
+      "id": "R039",
+      "original_label": "Object Handovers · A Review for Robotics",
+      "original_url": "https://arxiv.org/abs/2007.12952",
+      "observed_title": "Object Handovers: a Review for Robotics",
+      "observed_lead_author_or_publisher": "Valerio Ortenzi",
+      "observed_date": "2020-07-25",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v2",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2007.12952"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Survey distinguishes coordination before handover from physical exchange."
+    },
+    {
+      "id": "R040",
+      "original_label": "Shared Autonomy via Hindsight Optimization for Teleoperation and Teaming",
+      "original_url": "https://arxiv.org/abs/1706.00155",
+      "observed_title": "Shared Autonomy via Hindsight Optimization for Teleoperation and Teaming",
+      "observed_lead_author_or_publisher": "Shervin Javdani",
+      "observed_date": "2017-06-01",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/1706.00155"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Shared autonomy and intent uncertainty; example framework."
+    },
+    {
+      "id": "R041",
+      "original_label": "Learning Arbitration for Shared Autonomy",
+      "original_url": "https://arxiv.org/abs/1906.12280",
+      "observed_title": "Learning Arbitration for Shared Autonomy by Hindsight Data Aggregation",
+      "observed_lead_author_or_publisher": "Yoojin Oh",
+      "observed_date": "2019-06-28",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/1906.12280"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Specific learned arbitration scheme; preliminary results."
+    },
+    {
+      "id": "R042",
+      "original_label": "Robot Metacognition · Decision Making with Confidence for Tool Invention",
+      "original_url": "https://arxiv.org/abs/2511.16390",
+      "observed_title": "Robot Metacognition: Decision Making with Confidence for Tool Invention",
+      "observed_lead_author_or_publisher": "Ajith Anil Meera",
+      "observed_date": "2025-11-20",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2511.16390"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Proposed confidence-centered architecture; not evidence of consciousness or general metacognitive capacity."
+    },
+    {
+      "id": "R043",
+      "original_label": "Learning When to Ask for Help",
+      "original_url": "https://arxiv.org/abs/2305.16502",
+      "observed_title": "Learning When to Ask for Help: Efficient Interactive Navigation via Implicit Uncertainty Estimation",
+      "observed_lead_author_or_publisher": "Ifueko Igbinedion",
+      "observed_date": "2023-05-25",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v3",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2305.16502"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Learned assistance request in navigation; not universal rationality model."
+    },
+    {
+      "id": "R044",
+      "original_label": "Sim-to-Real Transfer of Robotic Control with Dynamics Randomization",
+      "original_url": "https://arxiv.org/abs/1710.06537",
+      "observed_title": "Sim-to-Real Transfer of Robotic Control with Dynamics Randomization",
+      "observed_lead_author_or_publisher": "Xue Bin Peng",
+      "observed_date": "2017-10-18",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v3",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/1710.06537"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Specific dynamics randomization demonstration."
+    },
+    {
+      "id": "R045",
+      "original_label": "Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World",
+      "original_url": "https://arxiv.org/abs/1703.06907",
+      "observed_title": "Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World",
+      "observed_lead_author_or_publisher": "Josh Tobin",
+      "observed_date": "2017-03-20",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/1703.06907"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Rendering randomization for visual transfer; no universal guarantee."
+    },
+    {
+      "id": "R046",
+      "original_label": "Reconciling Reality through Simulation",
+      "original_url": "https://arxiv.org/abs/2403.03949",
+      "observed_title": "Reconciling Reality through Simulation: A Real-to-Sim-to-Real Approach for Robust Manipulation",
+      "observed_lead_author_or_publisher": "Marcel Torne",
+      "observed_date": "2024-03-06",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v3",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2403.03949"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Specific RialTo method; digital twin usage is study-specific."
+    },
+    {
+      "id": "R047",
+      "original_label": "Real-is-Sim · Dynamic Digital Twin",
+      "original_url": "https://arxiv.org/abs/2504.03597",
+      "observed_title": "Real-is-Sim: Bridging the Sim-to-Real Gap with a Dynamic Digital Twin",
+      "observed_lead_author_or_publisher": "Jad Abou-Chakra",
+      "observed_date": "2025-04-04",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v2",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2504.03597"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Dynamic synchronization example; not a universal definition or frequency requirement."
+    },
+    {
+      "id": "R048",
+      "original_label": "Physically-Consistent Parameter Identification of Robots in Contact",
+      "original_url": "https://arxiv.org/abs/2409.09850",
+      "observed_title": "Physically-Consistent Parameter Identification of Robots in Contact",
+      "observed_lead_author_or_publisher": "Shahram Khorshidi",
+      "observed_date": "2024-09-15",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v2",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2409.09850"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Inertial parameter identification under contact assumptions."
+    },
+    {
+      "id": "R049",
+      "original_label": "Evaluating Real-World Robot Manipulation Policies in Simulation",
+      "original_url": "https://arxiv.org/abs/2405.05941",
+      "observed_title": "Evaluating Real-World Robot Manipulation Policies in Simulation",
+      "observed_lead_author_or_publisher": "Xuanlin Li",
+      "observed_date": "2024-05-09",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2405.05941"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "SIMPLER evaluation; correlation is empirical, not a proof of transfer."
+    },
+    {
+      "id": "R050",
+      "original_label": "LIBERO-Pro2.0",
+      "original_url": "https://arxiv.org/abs/2610.24587",
+      "observed_title": "LIBERO-Pro2.0: A Benchmark for Evaluating the Robustness of Embodied Foundation Models",
+      "observed_lead_author_or_publisher": "Xueyang Zhou",
+      "observed_date": "2026-10-17",
+      "date_precision": "day",
+      "date_meaning": "first_submission_reported",
+      "observed_version": "v1",
+      "source_kind": "arxiv_record",
+      "access_status": "direct",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.24587"
+      ],
+      "inspection_scope": "landing_metadata_or_documentation_excerpt",
+      "scientific_status": "not_claim_verified",
+      "publisher_peer_review_status": "not_independently_verified",
+      "rights_status": "pending",
+      "note": "Perturbation benchmark; scope limited to protocol and tested policies."
+    }
+  ],
+  "terms": [
+    {
+      "id": "G001",
+      "term": "Link",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A part of a robot treated as a single rigid body in a kinematic model.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Rigid-link abstraction is appropriate for the kinematics scope; flexible structures require a different model. Locate R001 chapter 2.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G002",
+      "term": "Joint",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A connection between links that constrains their relative motion.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Relative-motion constraint is accurate; the joint type determines permitted motion. Locate R001 chapter 2.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G003",
+      "term": "Degree of Freedom",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "An independent coordinate required locally to specify a system's configuration under its kinematic constraints.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "A degree of freedom is a locally independent parameter of configuration; distinguish mobility from number of actuators and from globally valid coordinates.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G004",
+      "term": "Reference Frame",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A coordinate system consisting of an origin and ordered basis axes, used to express positions, directions and orientations.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Specify spatial axes and frame origin; orientation and handedness conventions belong in examples.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G005",
+      "term": "Pose",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The position and orientation of a body relative to a reference frame.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Pose already distinguishes position and orientation relative to a frame; scope is rigid-body pose. Locate R001 chapter 3.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G006",
+      "term": "Configuration Space",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The set of all possible robot configurations under the chosen kinematic constraints.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Correct kinematic scope; obstacle-free configuration space is a subset, not a synonym.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G007",
+      "term": "Workspace",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The set of end-effector positions or poses a robot can reach under stated constraints.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Distinguishes position and pose workspaces; specify constraints and tool frame when giving examples.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G008",
+      "term": "Forward Kinematics",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The mapping from joint coordinates to the pose of a link or tool.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Correct map from joint configuration; base and tool frames and kinematic model must be specified. Locate R001 chapter 4.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G009",
+      "term": "Inverse Kinematics",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The problem of finding configurations that realize a requested pose or spatial constraint.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Correctly poses a problem rather than promising a unique solution; joint limits and unreachable targets matter.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G010",
+      "term": "Jacobian",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A configuration-dependent linear map from generalized joint velocities to a specified task-space velocity.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "A task Jacobian need not be a square or invertible matrix; distinguish geometric twist from analytic parameter rates.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G011",
+      "term": "Actuator",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A device that converts supplied energy into mechanical motion or effort.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R002",
+        "R001"
+      ],
+      "review_note": "Energy-to-mechanical output is suitably broad; R002 is an application not a comprehensive actuator taxonomy.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G012",
+      "term": "Torque",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A moment of force about a point or axis, usually expressed in newton metres.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Units and numerical example are consistent; vector moment depends on reference point and axis.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G013",
+      "term": "Robot Dynamics",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The relationships among motion, inertia and applied forces or torques in a robot.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001",
+        "R003"
+      ],
+      "review_note": "Correct general relationship; scope should include constraints, external forces and model assumptions.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G014",
+      "term": "Feedback Control",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Control that uses measured or estimated output or state to update commands.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001",
+        "R004"
+      ],
+      "review_note": "Measured or estimated variables may close the loop; R004 is directly relevant to output feedback.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G015",
+      "term": "Feedforward Control",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A control contribution computed from references, models or known disturbances without relying on the current feedback error.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R001",
+        "R005"
+      ],
+      "review_note": "Avoid implying temporal precedence over any actual error; feedforward may operate together with feedback.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G016",
+      "term": "Proportional–Integral–Derivative Control",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Feedback that combines terms based on current error, accumulated error and the rate of error change.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Correct conventional PID decomposition; practical versions may filter derivatives or omit one term.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G017",
+      "term": "Impedance Control",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "Control that aims to realize a specified dynamic relationship between motion and interaction forces or torques.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R005",
+        "R001"
+      ],
+      "review_note": "Impedance is a desired dynamic relation, not necessarily a simple motion response; distinguish impedance and admittance implementations.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G018",
+      "term": "Model Predictive Control",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A control method that repeatedly solves a finite-horizon model-based optimization problem, applies an initial portion of the solution and replans using updated information.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R003",
+        "R006"
+      ],
+      "review_note": "Receding-horizon MPC does not require continuous trajectories or executing a fixed first fraction; state estimation and constraints depend on formulation.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G019",
+      "term": "Whole-Body Control",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Coordinated control of multiple body parts to satisfy tasks and physical constraints together.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R007",
+        "R002"
+      ],
+      "review_note": "Coordination is appropriate; no single architecture or solver implied. R007 is a survey.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G020",
+      "term": "Control Frequency",
+      "editorial_disposition": "hold_for_evidence",
+      "candidate_definition": "The rate at which a specified control loop updates its output, expressed in cycles per second for a periodic loop.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R008"
+      ],
+      "review_note": "Example arithmetic is correct (200 Hz implies 5 ms at regular intervals), but R008 is a specific implementation. Pin a general control-loop source and distinguish sensing, inference, command and actuator-update rates.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G021",
+      "term": "Proprioception",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "Sensing information about the robot's own body state, such as joint position, movement and internally sensed loads.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R009",
+        "R010"
+      ],
+      "review_note": "Separate sensing of body state from the maintained model; internal effort can be sensed or estimated, not all proprioceptive sensors measure it directly.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G022",
+      "term": "Exteroception",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Sensing properties of the environment through signals such as light, range or contact.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R011",
+        "R009"
+      ],
+      "review_note": "External/environment sensing is appropriate; contact may inform body and environment jointly, so classification is functional.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G023",
+      "term": "Encoder",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A sensor that converts linear or angular motion into signals from which position or displacement can be inferred.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R002",
+        "R001"
+      ],
+      "review_note": "Position/displacement scope accommodates incremental and absolute encoders; distinguish direct velocity estimation.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G024",
+      "term": "Inertial Measurement Unit",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A sensor unit typically combining accelerometers and gyroscopes to measure specific force and angular velocity along multiple axes.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R012",
+        "R002"
+      ],
+      "review_note": "The ROS source link is not directly accessible; verify a general IMU reference. Accelerometers measure specific force, not gravity-free acceleration.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G025",
+      "term": "Sensor Fusion",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "Combining measurements or estimates from multiple sensing sources to obtain a more informative estimate, with uncertainty and dependencies treated according to the method.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R012",
+        "R013"
+      ],
+      "review_note": "Avoid implying every fusion method explicitly models dependencies; report assumptions, correlations and uncertainty when available.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G026",
+      "term": "State Estimation",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Inferring relevant system variables from observations and a model of how the system evolves.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R004",
+        "R013"
+      ],
+      "review_note": "Correct inference abstraction; state definition and model assumptions must be explicit, including non-model-based estimators.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G027",
+      "term": "Odometry",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Estimating relative motion by accumulating incremental motion measurements over time.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R012",
+        "R014"
+      ],
+      "review_note": "Correct relative-motion accumulation; wheel, visual and inertial odometry differ and drift is not guaranteed in every case.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G028",
+      "term": "Uncertainty",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Limited knowledge about a quantity or outcome, represented for example by bounds or a probability distribution.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R015",
+        "R013"
+      ],
+      "review_note": "Adequate broad framing; distinguish aleatoric and epistemic uncertainty in the extended entry.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G029",
+      "term": "Belief State",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A representation of an agent's information about the current state; in a POMDP, a probability distribution over states conditioned on the action and observation history.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R015"
+      ],
+      "review_note": "A general belief representation is not always probabilistic, but for a POMDP the belief is the conditional state distribution.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G030",
+      "term": "Body Schema",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "An action-oriented representation or organization of body knowledge that supports estimating and using the body's spatial and sensorimotor relationships.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R010",
+        "R009"
+      ],
+      "review_note": "Do not imply all robots use an explicit centralized body representation; distinguish proprioception, body model and action-oriented schema.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G031",
+      "term": "Camera Calibration",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Estimating parameters that relate scene geometry to image measurements, including lens effects and relevant camera poses.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R016"
+      ],
+      "review_note": "Intrinsic/extrinsic parameters and distortion are appropriate; calibration scope may also include time offsets or other sensors.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G032",
+      "term": "Stereo Vision",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "Estimating scene structure from two viewpoints using their relative imaging geometry and corresponding visual information.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R017"
+      ],
+      "review_note": "Not all stereo methods require explicit matching; relative geometry and multi-view constraints are the key distinction.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G033",
+      "term": "Disparity",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The difference in image coordinates of matching points in two views, usually horizontal after stereo rectification.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R017"
+      ],
+      "review_note": "Rectified horizontal disparity convention is explicit; inverse depth example assumes fixed focal length and baseline and nonzero disparity.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G034",
+      "term": "Depth Map",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "An image-aligned array recording depth for visible scene points under a specified depth convention.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R017",
+        "R011"
+      ],
+      "review_note": "Depth convention is explicit; invalid pixels, occlusions and axial depth versus range belong in extended notes.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G035",
+      "term": "Point Cloud",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A collection of points in a coordinate frame sampling visible surfaces or spatial structure.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R018",
+        "R011"
+      ],
+      "review_note": "Point cloud need not be dense or surface-only; definition admits sampled spatial structure.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G036",
+      "term": "Registration",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Estimating a transformation that aligns overlapping data in a common frame.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R018"
+      ],
+      "review_note": "General alignment definition is appropriate; rigid/nonrigid variants and correspondence assumptions vary.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G037",
+      "term": "Simultaneous Localization and Mapping",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "Jointly estimating a robot's pose or trajectory and a representation of its environment using observations and motion information.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R014"
+      ],
+      "review_note": "Localization and mapping are jointly estimated; not every SLAM system starts with an entirely unknown environment.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G038",
+      "term": "Active Perception",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Choosing actions to collect information that matters for a task.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R019",
+        "R020"
+      ],
+      "review_note": "Task-relevant information collection is the key distinction; examples should not define a universal utility function.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G039",
+      "term": "Next Best View",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A sensing viewpoint selected according to a stated criterion for expected information or task benefit, subject to sensing and motion constraints.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R019",
+        "R020"
+      ],
+      "review_note": "Distinguish a next-best-view candidate from a proven global optimum; objectives may include information gain or task utility.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G040",
+      "term": "Occlusion",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Loss of visibility when another surface blocks the line of sight to a target.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R019"
+      ],
+      "review_note": "Line-of-sight blocking is the geometric case; self-occlusion and partial visibility are useful extensions.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G041",
+      "term": "Motion Planning",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Finding a feasible motion from an initial state to a goal while respecting constraints.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R021",
+        "R001"
+      ],
+      "review_note": "Feasibility and constraints are correct; distinguish geometric, kinodynamic and task planning.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G042",
+      "term": "Path",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A geometric sequence or curve of configurations with no prescribed timing.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001",
+        "R021"
+      ],
+      "review_note": "Geometric path has no timing assignment; parameterization need not represent time.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G043",
+      "term": "Trajectory",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A time-indexed specification of states or configurations, sometimes paired with control inputs.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R021",
+        "R001"
+      ],
+      "review_note": "Time-indexed trajectory is distinguished from a geometric path; control association is optional.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G044",
+      "term": "Collision Checking",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Testing whether modeled bodies intersect or violate a specified clearance at a configuration or along a motion.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R021"
+      ],
+      "review_note": "Includes self-collision and clearance; distinguish discrete checking from continuous guarantees.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G045",
+      "term": "Sampling-Based Planning",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Planning that explores a space by drawing samples and testing feasible connections between them.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001",
+        "R011"
+      ],
+      "review_note": "Appropriate algorithm-family definition; sampling strategy and completeness guarantees depend on planner.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G046",
+      "term": "Trajectory Optimization",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "Optimizing a time-indexed motion and, where applicable, its controls to satisfy constraints and minimize or maximize a specified objective.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R003",
+        "R011"
+      ],
+      "review_note": "A trajectory optimization may optimize feasibility without a substantive objective, use discrete time, and jointly choose controls.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G047",
+      "term": "Center of Mass",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The mass-weighted average position of a system’s constituent parts.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R006",
+        "R001"
+      ],
+      "review_note": "Mass-weighted center is correct; robot/load system boundary must be specified.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G048",
+      "term": "Support Polygon",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "For coplanar supporting contacts, the convex hull of their contact points or contact regions on the support plane.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R007",
+        "R006"
+      ],
+      "review_note": "Convex hull is based on relevant support contacts or contact regions; coplanarity and contact assumptions are material.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G049",
+      "term": "Zero Moment Point",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "When defined, a point on a support plane about which the tangential components of the resultant contact moment are zero.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R006",
+        "R007"
+      ],
+      "review_note": "Specify resultant contact wrench, support plane and nonzero normal force; ZMP alone does not establish dynamic stability.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G050",
+      "term": "Loco-Manipulation",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Coordinating locomotion with manipulation to accomplish a shared task.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R022",
+        "R007"
+      ],
+      "review_note": "Coordination of locomotion and manipulation is the core idea; R022 is a particular testbed.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G051",
+      "term": "End Effector",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The part of a robot that acts directly on the task environment, often mounted at the end of an arm.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001",
+        "R011"
+      ],
+      "review_note": "Definition includes tools beyond grippers and arms; distinguish task frame from device.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G052",
+      "term": "Gripper",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "An end effector designed to acquire, hold and release objects.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R011",
+        "R023"
+      ],
+      "review_note": "Acquire/hold/release is appropriate for grippers; different gripping mechanisms and materials are examples.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G053",
+      "term": "Grasp",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A contact arrangement through which a robot holds or constrains an object.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R001",
+        "R011"
+      ],
+      "review_note": "A contact arrangement need not be force-closure or involve a conventional gripper.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G054",
+      "term": "Force Closure",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A grasp property in which admissible contact wrenches can balance an external wrench in any direction under the assumed contact model, without finite actuator or contact-force limits.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R001"
+      ],
+      "review_note": "Force closure is existence of feasible contact wrenches resisting arbitrary external wrench directions under the idealized model, not an actual capacity guarantee.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G055",
+      "term": "Friction Cone",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "The set of unilateral contact forces allowed without sliding by a specified Coulomb point-contact model.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R001",
+        "R005"
+      ],
+      "review_note": "Include unilateral normal force and sticking limit; dynamic friction and distributed contact are outside this model.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G056",
+      "term": "Tactile Sensing",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Measuring local physical interactions through contact with a sensing surface.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R023",
+        "R024"
+      ],
+      "review_note": "Local interaction measurements are broad enough to include pressure, deformation and tactile imagery.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G057",
+      "term": "Slip Detection",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Identifying relative tangential motion at a contact from sensor measurements.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R023"
+      ],
+      "review_note": "Slip can be estimated before or during gross motion; do not promise a detection latency from R023.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G058",
+      "term": "Force Integration",
+      "editorial_disposition": "hold_for_evidence",
+      "candidate_definition": "In contact-rich manipulation, the use of force or torque feedback within a policy's observation processing, action selection or control.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R025",
+        "R005"
+      ],
+      "review_note": "Force integration is a contextual expression, not a settled formal term; R025 is a five-day-old preprint record. Scope to force/torque feedback in policies and distinguish force control from observation fusion.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G059",
+      "term": "Dexterous Manipulation",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Skilled control of object motion through coordinated contact changes, often involving several fingers.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R024",
+        "R011"
+      ],
+      "review_note": "Dexterity is broader than finger count; skilled contact changes are a useful but not exclusive characterization.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G060",
+      "term": "Bimanual Manipulation",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Coordinated use of two hands or arms on a task.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R026"
+      ],
+      "review_note": "Two-arm/hand coordination is accurate; tasks may be simultaneous or sequential.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G061",
+      "term": "Policy",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A rule or model that maps available information to an action or a distribution over actions.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R027"
+      ],
+      "review_note": "Policy may use history, observation or belief rather than state alone; R027 supports general formalism.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G062",
+      "term": "Observation",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Information available to an agent at a decision step, which may reveal only part of the underlying state.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R027",
+        "R015"
+      ],
+      "review_note": "Observation is what is available to the agent, not necessarily the environment state; formal observation models differ.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G063",
+      "term": "Action",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A choice issued by an agent through its control interface at a decision step.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R027",
+        "R026"
+      ],
+      "review_note": "Action abstraction is correct at a chosen interface; action representation is not necessarily a low-level actuator command.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G064",
+      "term": "Reward",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "In standard reinforcement learning, a scalar signal associated with transitions or decisions that contributes to the objective used to evaluate behavior.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R027"
+      ],
+      "review_note": "Reward is a scalar signal in standard RL, not necessarily human feedback or the full objective; distinguish reward and return.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G065",
+      "term": "Reinforcement Learning",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A family of methods for learning decision-making behavior from interaction data using an objective based on expected cumulative rewards.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R027",
+        "R003"
+      ],
+      "review_note": "Offline RL can use recorded interactions rather than fresh online interaction; return and discount depend on formulation.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G066",
+      "term": "Imitation Learning",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Learning behavior from examples provided by a demonstrator.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R028",
+        "R026"
+      ],
+      "review_note": "Demonstration-based learning is correct; methods may infer objectives or actions and use nonhuman demonstrators.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G067",
+      "term": "Behavior Cloning",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "An imitation learning method that trains a policy to predict demonstrated actions from the corresponding inputs.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R029",
+        "R028"
+      ],
+      "review_note": "Supervised prediction of demonstrated actions is appropriate; distinguish BC from interactive imitation and inverse RL.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G068",
+      "term": "Demonstration",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "An example of how to perform a task, often recorded as a sequence of observations and actions.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R026",
+        "R028"
+      ],
+      "review_note": "Demonstrations can be partial, state-only or unlabelled; example scope is observation-action recording.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G069",
+      "term": "Action Chunking",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "An action-generation strategy that predicts a temporally ordered sequence of multiple actions per inference rather than a single action; the execution schedule may use all or only part of that sequence.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R026",
+        "R030"
+      ],
+      "review_note": "ACT predicts chunks, but prediction chunk length and actually executed prefix are different; no particular architecture implied.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G070",
+      "term": "Diffusion Policy",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A policy that generates actions by iteratively denoising samples conditioned on observations.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R030"
+      ],
+      "review_note": "Conditional denoising description is appropriate; distinguish the named method from broader diffusion-based policy families.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G071",
+      "term": "Embodied AI",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The study and design of agents whose intelligence develops or operates through sensing and acting in an environment.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R031"
+      ],
+      "review_note": "Supports simulated and physical embodied agents; do not imply every embodiment learns online.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G072",
+      "term": "Vision-Language-Action Model",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A learned robot policy conditioned on visual observations and language, often with other robot-state inputs, that produces an action representation for embodied control.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R032"
+      ],
+      "review_note": "VLA is a learned policy family; visual and language inputs may be supplemented by robot state and outputs may be tokens, continuous values or chunks.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G073",
+      "term": "World Model",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A model of how an environment evolves, often predicting consequences of candidate actions.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R033"
+      ],
+      "review_note": "World model may represent latent or observable dynamics and can be action-conditioned; not necessarily used to generate actions.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G074",
+      "term": "World Action Model",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "An emerging family of embodied models that couples action generation with predictive modeling of future world observations or states; the coupling may occur during training, planning or inference, depending on the architecture.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R034",
+        "R035"
+      ],
+      "review_note": "Emerging WAM taxonomy includes joint and cascaded architectures. Avoid implying prediction must be explicit at runtime or a single shared output head. Distinguish forecast, supervision and policy reliability.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G075",
+      "term": "Future Supervision",
+      "editorial_disposition": "hold_for_evidence",
+      "candidate_definition": "A training strategy that uses observations, states or representations from later time steps as targets or learning signals for a model.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R036",
+        "R037"
+      ],
+      "review_note": "Both original URLs were inaccessible; corroborating indexed abstracts are insufficient for claim-level approval. Future targets can be latent or observable and need not be exposed during inference.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G076",
+      "term": "Robot-Use Agent",
+      "editorial_disposition": "hold_for_evidence",
+      "candidate_definition": "An agent that treats a robot as a tool accessed through action and observation interfaces, often delegating low-level execution to robot-side control.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R038"
+      ],
+      "review_note": "R038 is an author essay proposing a term, not a standardized category. Scope as a working description and seek additional primary examples.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G077",
+      "term": "Latent State",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "An internal variable representing aspects of the underlying system that are not observed directly.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R033",
+        "R015"
+      ],
+      "review_note": "An unobserved variable may be learned or model-defined; latent state is not automatically a sufficient statistic.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G078",
+      "term": "Visuomotor Policy",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A policy that uses visual input to choose motor actions, possibly together with other observations.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R030",
+        "R032"
+      ],
+      "review_note": "A visual-input policy may also use language, proprioception or other modalities; no architecture restriction.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G079",
+      "term": "Rollout",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A sequence produced by running a policy or action sequence in a real, simulated or learned environment.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R027",
+        "R033"
+      ],
+      "review_note": "Rollout may be actual or predicted; specify policy, environment and horizon in reported evaluations.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G080",
+      "term": "Prediction Horizon",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The time span or number of future steps covered by a prediction.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R003",
+        "R036"
+      ],
+      "review_note": "Time span and number of steps are distinct units; example assumes constant sampling interval.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G081",
+      "term": "Human–Robot Interaction",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The study and design of how people and robots communicate, coordinate and affect one another.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R039",
+        "R040"
+      ],
+      "review_note": "Interaction includes more than handovers and shared autonomy; add broader field-level reference in later review.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G082",
+      "term": "Teleoperation",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Control of a robot by a person through a remote interface.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R040",
+        "R028"
+      ],
+      "review_note": "Remote operation may be direct or supervisory and include local autonomy.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G083",
+      "term": "Shared Autonomy",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "An arrangement in which a person and an autonomous system both contribute to action selection or control.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R040",
+        "R041"
+      ],
+      "review_note": "Joint contribution to control is accurate; shared autonomy does not necessarily mean simultaneous continuous blending.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G084",
+      "term": "Intent Inference",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Estimating a person’s likely goal or intended action from available evidence.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R040"
+      ],
+      "review_note": "Inference is uncertain and depends on prior/model; do not claim access to mental states.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G085",
+      "term": "Control Arbitration",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Choosing or combining commands from multiple control sources according to a decision rule.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R041"
+      ],
+      "review_note": "Selection or blending is correct; arbitration logic need not be learned.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G086",
+      "term": "Human-in-the-Loop Learning",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Learning in which a person supplies corrections, labels, demonstrations or evaluations during the learning process.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R028"
+      ],
+      "review_note": "Human input must affect the learning process; distinguish a human in the execution loop alone.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G087",
+      "term": "Object Handover",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A coordinated transfer of physical control of an object between agents.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R039"
+      ],
+      "review_note": "Physical control transfer is correct at the exchange level; include coordination before and after the exchange in extended entry.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G088",
+      "term": "Robot Metacognition",
+      "editorial_disposition": "hold_for_evidence",
+      "candidate_definition": "A research concept for monitoring and regulating aspects of a robot's own inference, knowledge or performance, operationalized through explicit measurable mechanisms.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R042"
+      ],
+      "review_note": "R042 proposes one confidence-based architecture. Do not equate monitoring with consciousness or demonstrated general capacity; need broader literature and operational criteria.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G089",
+      "term": "Help Seeking",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A behavior or decision policy through which a robot requests external assistance when its task, uncertainty or operating conditions warrant intervention.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R043"
+      ],
+      "review_note": "Request policy need not optimize an explicit expected-benefit function; threshold/rule/learned approaches exist.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G090",
+      "term": "Partially Observable Markov Decision Process",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "A sequential decision model with partially observed Markov states, actions, transition and observation models and rewards, in which the agent acts using available information rather than direct access to the true state.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R015"
+      ],
+      "review_note": "Formal POMDP includes a transition model, observation model, reward and initial belief, with horizon/discount according to formulation.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G091",
+      "term": "Sim-to-Real Transfer",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Applying a policy or capability developed in simulation to a physical robot.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R044",
+        "R045"
+      ],
+      "review_note": "Transfer may require adaptation and is not guaranteed; physical evaluation is distinct from training success.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G092",
+      "term": "Real-to-Sim",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Using measurements of a physical system to construct or update a simulation of it.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R046",
+        "R047"
+      ],
+      "review_note": "Using real measurements to construct or update simulation is accurate; not every reconstruction is a synchronized twin.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G093",
+      "term": "Reality Gap",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A discrepancy between simulated and physical behavior or observations that can affect transfer.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R044",
+        "R047"
+      ],
+      "review_note": "Correct sim/real discrepancy; quantify relative to a specified task, signal and evaluation protocol.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G094",
+      "term": "Domain Randomization",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Varying selected properties of training environments to reduce reliance on any one configuration.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R044",
+        "R045"
+      ],
+      "review_note": "Varying training domains is correct; randomization distribution must be documented and does not guarantee transfer.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G095",
+      "term": "System Identification",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "Inferring a dynamical model or its parameters from observed inputs and outputs.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R048"
+      ],
+      "review_note": "Model inference from observed inputs/outputs is accurate; identify structural versus parametric cases and identifiability assumptions.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G096",
+      "term": "Digital Twin",
+      "editorial_disposition": "hold_for_evidence",
+      "candidate_definition": "A digital representation associated with an identified physical system, linked to relevant real-world data and maintained for a stated purpose under an explicit update policy.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R047"
+      ],
+      "review_note": "R047 supports a particular synchronized implementation; broader digital-twin definitions vary by sector and linkage/update convention. Seek a normative or domain-neutral reference before adopting a universal definition.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G097",
+      "term": "Benchmark",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "A specified set of tasks, conditions, metrics and procedures for comparing systems.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R049",
+        "R050"
+      ],
+      "review_note": "Tasks, conditions, metrics and procedures define a comparison; include version, eligibility and aggregation in publication.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G098",
+      "term": "Success Rate",
+      "editorial_disposition": "refine_candidate",
+      "candidate_definition": "The observed proportion of eligible evaluated trials that meet a specified success criterion under a defined protocol.",
+      "definition_changed": true,
+      "reference_ids": [
+        "R049",
+        "R029"
+      ],
+      "review_note": "Denominator must be eligible trials under a stated treatment of timeouts, exclusions and missing outcomes; observed rate is an estimate, not guaranteed probability.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G099",
+      "term": "Generalization",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The ability to perform on cases outside the specific examples used for training.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R029"
+      ],
+      "review_note": "Generalization requires a declared train/test separation and type of novelty, not just a successful single example.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    },
+    {
+      "id": "G100",
+      "term": "Robustness",
+      "editorial_disposition": "retain_candidate",
+      "candidate_definition": "The extent to which a system maintains performance under specified disturbances or changes.",
+      "definition_changed": false,
+      "reference_ids": [
+        "R050"
+      ],
+      "review_note": "Robustness is relative to disturbances, operating domain and chosen performance metrics; distinguish it from generalization.",
+      "review_scope": "AI_assisted_editorial_triage",
+      "claim_verification": "pending_section_level_evidence",
+      "human_review": "pending",
+      "publication_status": "draft_only"
+    }
+  ],
+  "edges": [
+    {
+      "id": "P001",
+      "subject": "G016",
+      "predicate": "narrower_than",
+      "object": "G014",
+      "evidence": [
+        {
+          "reference_id": "R001",
+          "locator": "Book companion; chapter locator pending",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "PID is a feedback-control family; scope is conventional error-based PID.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P002",
+      "subject": "G052",
+      "predicate": "narrower_than",
+      "object": "G051",
+      "evidence": [
+        {
+          "reference_id": "R011",
+          "locator": "Landing metadata or topic excerpt; section locator pending",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "A gripper is a type of end effector; not every end effector grips.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P003",
+      "subject": "G067",
+      "predicate": "narrower_than",
+      "object": "G066",
+      "evidence": [
+        {
+          "reference_id": "R028",
+          "locator": "Landing metadata or topic excerpt; section locator pending",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "Behavior cloning is a form of imitation learning; locate a direct treatment of BC.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P004",
+      "subject": "G070",
+      "predicate": "narrower_than",
+      "object": "G061",
+      "evidence": [
+        {
+          "reference_id": "R030",
+          "locator": "Abstract; action diffusion",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "The named Diffusion Policy is a policy method; type relation uses method-family scope.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P005",
+      "subject": "G078",
+      "predicate": "narrower_than",
+      "object": "G061",
+      "evidence": [
+        {
+          "reference_id": "R030",
+          "locator": "Abstract; action diffusion",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "Visuomotor policies are policies characterized by visual input.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P006",
+      "subject": "G008",
+      "predicate": "contrasts_with",
+      "object": "G009",
+      "evidence": [
+        {
+          "reference_id": "R001",
+          "locator": "Book companion; chapter locator pending",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "Forward mapping and inverse problem are complementary, not logical opposites.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P007",
+      "subject": "G021",
+      "predicate": "contrasts_with",
+      "object": "G022",
+      "evidence": [
+        {
+          "reference_id": "R009",
+          "locator": "Landing metadata or topic excerpt; section locator pending",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "Functional distinction between own-body and external information; a sensor can inform both.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P008",
+      "subject": "G042",
+      "predicate": "contrasts_with",
+      "object": "G043",
+      "evidence": [
+        {
+          "reference_id": "R021",
+          "locator": "Landing metadata or topic excerpt; section locator pending",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "Path is geometric while trajectory is time-indexed; representations can be derived from one another.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P009",
+      "subject": "G074",
+      "predicate": "contrasts_with",
+      "object": "G073",
+      "evidence": [
+        {
+          "reference_id": "R034",
+          "locator": "Abstract; proposed taxonomy",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "WAM couples predictive modeling and action generation; world models need not generate actions.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P010",
+      "subject": "G091",
+      "predicate": "contrasts_with",
+      "object": "G092",
+      "evidence": [
+        {
+          "reference_id": "R046",
+          "locator": "Landing metadata or topic excerpt; section locator pending",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "Direction of transfer/model construction differs; workflows may use both.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P011",
+      "subject": "G099",
+      "predicate": "contrasts_with",
+      "object": "G100",
+      "evidence": [
+        {
+          "reference_id": "R050",
+          "locator": "Landing metadata or topic excerpt; section locator pending",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "Out-of-training cases and specified perturbations are different evaluation dimensions with possible overlap.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P012",
+      "subject": "G069",
+      "predicate": "related_to",
+      "object": "G070",
+      "evidence": [
+        {
+          "reference_id": "R030",
+          "locator": "Abstract; action diffusion",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "Action chunking and diffusion-based policy generation can be combined; neither implies the other.",
+      "status": "proposed",
+      "admitted": false
+    },
+    {
+      "id": "P013",
+      "subject": "G074",
+      "predicate": "supported_by",
+      "object": "R034",
+      "evidence": [
+        {
+          "reference_id": "R034",
+          "locator": "Abstract; proposed taxonomy",
+          "scope": "candidate_relation_rationale"
+        }
+      ],
+      "rationale": "Abstract proposes a family unifying predictive state modeling and action generation; scope is candidate terminology, not proof of performance.",
+      "status": "proposed",
+      "admitted": false
+    }
+  ],
+  "canonical_routes": [
+    {
+      "term_id": "G072",
+      "route": "https://openrgd.org/vla",
+      "role": "existing_definition",
+      "status": "observed_live",
+      "evidence": "https://openrgd.org/vla",
+      "decision": "Reuse as canonical destination; no competing glossary definition route without editorial review."
+    },
+    {
+      "term_id": "G074",
+      "route": "https://worldactionmodels.org/what-is-a-world-action-model/",
+      "role": "specialist_knowledge_definition",
+      "status": "repository_policy_observed_live_unverified",
+      "evidence": "https://github.com/OpenRGD/worldactionmodels.org/blob/main/site-policy.json",
+      "source_blob": "5d33d0d36ed6eccaa0bb892919d1abd26c5daf74",
+      "decision": "Propose existing Knowledge route as canonical; reconcile exact live canonical, indexability and owner before admission. Research host is not the knowledge authority."
+    },
+    {
+      "term_id": "G074",
+      "route": "https://worldactionmodel.org/",
+      "role": "original_research",
+      "status": "repository_policy_observed_live_unverified",
+      "evidence": "https://github.com/OpenRGD/worldactionmodel.org/blob/main/site-policy.json",
+      "source_blob": "e9611cf34cc1b99241312dfaf9b148d6adc6f4fe",
+      "decision": "Research companion only; do not duplicate Knowledge taxonomy or allocate a new research claim."
+    },
+    {
+      "term_id": "G030",
+      "route": "https://bodyschema.org/",
+      "role": "specialist_research",
+      "status": "repository_scope_observed_live_unverified",
+      "evidence": "https://github.com/OpenRGD/bodyschema.org/blob/main/README.md",
+      "source_blob": "bf495bbcffc5ca23d598809420ba624c9d6b1f40",
+      "decision": "Research link; definition route ownership still requires confirmation. Do not equate research charter with canonical glossary definition."
+    },
+    {
+      "term_id": "G091",
+      "route": "https://simtoreal.org/",
+      "role": "possible_specialist_portal",
+      "status": "unverified",
+      "evidence": null,
+      "decision": "Hold canonical route allocation pending exact repository/domain and owner reconciliation."
+    },
+    {
+      "term_id": "G072",
+      "route": "https://vlapolicies.org/",
+      "role": "specialist_research",
+      "status": "repository_scope_observed_live_unverified",
+      "evidence": "https://github.com/OpenRGD/vlapolicies.org/blob/main/README.md",
+      "source_blob": "937dfae708a888ce6cdbaf797073b2fd3677c72a",
+      "decision": "Research companion; not a competing general VLA definition."
+    }
+  ]
+}

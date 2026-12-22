@@ -1,0 +1,81 @@
+{
+  "version": "0.1.0-candidate",
+  "status": "proposed_not_admitted",
+  "language": "en",
+  "identifier": {
+    "concept": "G followed by at least three decimal digits; never recycle; historical G001–G100 preserved",
+    "reference": "R followed by at least three decimal digits; source identity separate from concept identity",
+    "uri_pattern": "proposed stable URI namespace, not allocated; route identity and concept identity are separate",
+    "aliases": "Lexical aliases are not IDs or asserted equivalences. Disambiguation and homonym review required."
+  },
+  "nodes": [
+    "concept",
+    "reference"
+  ],
+  "relation_types": {
+    "related_to": {
+      "subject": "concept",
+      "object": "concept",
+      "symmetric": true,
+      "transitive": false,
+      "skos": "skos:related"
+    },
+    "narrower_than": {
+      "subject": "concept",
+      "object": "concept",
+      "symmetric": false,
+      "transitive": false,
+      "skos": "skos:broader",
+      "inverse": "broader_than",
+      "note": "Subject is the more specific concept; direct link only. SKOS broaderTransitive is computed separately."
+    },
+    "broader_than": {
+      "subject": "concept",
+      "object": "concept",
+      "symmetric": false,
+      "transitive": false,
+      "skos": "skos:narrower",
+      "inverse": "narrower_than",
+      "note": "Input inverse accepted; normalize to narrower_than."
+    },
+    "contrasts_with": {
+      "subject": "concept",
+      "object": "concept",
+      "symmetric": true,
+      "transitive": false,
+      "skos": null,
+      "note": "Conceptual distinction, not logical disjointness or exclusion."
+    },
+    "depends_on": {
+      "subject": "concept",
+      "object": "concept",
+      "symmetric": false,
+      "transitive": false,
+      "skos": null,
+      "note": "Declared conceptual prerequisite, not runtime dependency or automatically inferred causality."
+    },
+    "supported_by": {
+      "subject": "concept",
+      "object": "reference",
+      "symmetric": false,
+      "transitive": false,
+      "skos": null,
+      "note": "Claim-scoped evidential relationship, not proof or endorsement; evidence locator and human review required."
+    }
+  },
+  "reserved_not_supported": [
+    "implemented_by",
+    "evaluated_by"
+  ],
+  "rules": [
+    "Historical 202 related pairs are a frozen unqualified adjacency layer and are not promoted to approved statements.",
+    "Candidate edges are separate; no claim of semantic admission.",
+    "Store each symmetric assertion once; normalize inverse hierarchy into narrower_than.",
+    "No self-edge, dangling endpoint, duplicate normalized assertion or hierarchy cycle.",
+    "A future SKOS projection must not emit skos:related between concepts connected by a transitive hierarchy; suppress the legacy adjacency in that projection, without deleting history.",
+    "No automatic transitivity for related_to, contrasts_with or depends_on.",
+    "supported_by must point to a reference with a claim-scoped locator; no concept-to-concept evidence links.",
+    "No production mutation, public URI allocation, RDF publication or source claim approval in 01C."
+  ],
+  "normative_reference": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
+}
