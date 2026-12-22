@@ -1,0 +1,26 @@
+{
+  "milestone": "GLOSSARY-01A",
+  "version": "0.1.0",
+  "date": "2026-12-22",
+  "language": "en",
+  "status": "internal_draft",
+  "publication_authorized": false,
+  "scientific_review": "not_performed",
+  "source": {
+    "filename": "OpenRGD-Glossary-01A.html",
+    "size_bytes": 126935,
+    "sha256": "bf12be58639a5db3877ee3de2d21c5ccb64b760a58843bc604b30d9bdfa313a3",
+    "normalized_compact_sha256": "bdbe2d5c6b959662b3c39a7f5135ed4cb000ad13d74708cc47115d3ae43f52c1",
+    "extraction": "Independent HTML DOM extraction cross-checked against complete indexed text and exact ordered link/reference mapping (FNV-1a 64 over UTF-16 code units: b6b8f99945d898e0). Raw original remains in source library; no original bytes committed."
+  },
+  "counts": {
+    "terms": 100,
+    "disciplines": 10,
+    "undirected_related_pairs": 202,
+    "directed_adjacencies": 404,
+    "references": 50
+  },
+  "relation_semantics": "Unqualified symmetric related_to only; no inferred hierarchy, dependency or causality",
+  "reference_semantics": "Unverified suggested reading, not claim-level evidence; exact labels and hrefs preserved",
+  "license_status": "proposed_not_granted"
+}
