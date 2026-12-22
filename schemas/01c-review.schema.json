@@ -1,0 +1,248 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GLOSSARY-01C editorial candidate review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "receipt",
+    "sources",
+    "terms",
+    "edges",
+    "canonical_routes"
+  ],
+  "properties": {
+    "receipt": {
+      "type": "object",
+      "required": [
+        "milestone",
+        "base_commit",
+        "status",
+        "publication_authorized"
+      ],
+      "properties": {
+        "milestone": {
+          "const": "GLOSSARY-01C"
+        },
+        "base_commit": {
+          "const": "f855eb0f4cdcc95892e2613be58a4896046118da"
+        },
+        "status": {
+          "const": "editorial_candidate"
+        },
+        "publication_authorized": {
+          "const": false
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 50,
+      "maxItems": 50,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "original_url",
+          "observed_title",
+          "source_kind",
+          "access_status",
+          "evidence_urls",
+          "scientific_status",
+          "rights_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^R[0-9]{3,}$"
+          },
+          "original_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "observed_title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_kind": {
+            "enum": [
+              "arxiv_record",
+              "paper",
+              "book_companion",
+              "course_notes",
+              "textbook_chapter",
+              "technical_documentation",
+              "author_essay"
+            ]
+          },
+          "access_status": {
+            "enum": [
+              "direct",
+              "primary_index",
+              "secondary_index"
+            ]
+          },
+          "evidence_urls": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
+          "scientific_status": {
+            "const": "not_claim_verified"
+          },
+          "rights_status": {
+            "const": "pending"
+          }
+        }
+      }
+    },
+    "terms": {
+      "type": "array",
+      "minItems": 100,
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "term",
+          "editorial_disposition",
+          "candidate_definition",
+          "definition_changed",
+          "reference_ids",
+          "review_note",
+          "claim_verification",
+          "human_review",
+          "publication_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^G[0-9]{3,}$"
+          },
+          "editorial_disposition": {
+            "enum": [
+              "retain_candidate",
+              "refine_candidate",
+              "hold_for_evidence"
+            ]
+          },
+          "candidate_definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition_changed": {
+            "type": "boolean"
+          },
+          "reference_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^R[0-9]{3,}$"
+            }
+          },
+          "human_review": {
+            "const": "pending"
+          },
+          "claim_verification": {
+            "const": "pending_section_level_evidence"
+          },
+          "publication_status": {
+            "const": "draft_only"
+          }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "subject",
+          "predicate",
+          "object",
+          "evidence",
+          "rationale",
+          "status",
+          "admitted"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^P[0-9]{3,}$"
+          },
+          "subject": {
+            "type": "string",
+            "pattern": "^G[0-9]{3,}$"
+          },
+          "predicate": {
+            "enum": [
+              "related_to",
+              "narrower_than",
+              "broader_than",
+              "contrasts_with",
+              "depends_on",
+              "supported_by"
+            ]
+          },
+          "object": {
+            "type": "string",
+            "pattern": "^[GR][0-9]{3,}$"
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "reference_id",
+                "locator",
+                "scope"
+              ],
+              "properties": {
+                "reference_id": {
+                  "type": "string",
+                  "pattern": "^R[0-9]{3,}$"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "scope": {
+                  "const": "candidate_relation_rationale"
+                }
+              }
+            }
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "const": "proposed"
+          },
+          "admitted": {
+            "const": false
+          }
+        }
+      }
+    },
+    "canonical_routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "term_id",
+          "route",
+          "role",
+          "status",
+          "decision"
+        ]
+      }
+    }
+  }
+}

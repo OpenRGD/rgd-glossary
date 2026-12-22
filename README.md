@@ -6,10 +6,15 @@ The frozen [01A corpus](corpus/01a.json) preserves 100 concepts, 10 disciplines,
 
 This repository proposes semantic custody of concept IDs, relationships and scientific evidence contracts. Italia Robotica's existing centralized CMS owns editorial workflow/publication, OpenRGD/database owns shared database change admission, and OpenRGD/openrgd.org owns the public presentation. No new CMS, database, IAM, deployment project or automatic publishing. No public licensing grant yet.
 
+## Scientific review candidate (01C)
+
+See [review inventory and scope](review/README.md), [semantic contract](contracts/semantic-contract.v0.1.json) and [acceptance gates](governance/01C-REVIEW-GATE.md). Source identity and per-entry editorial review do not confer scientific or publication approval.
+
 ## Offline validation
 
 ```sh
 python3 scripts/validate.py
+python3 -m scripts.validate_review
 python3 -m unittest discover -s tests -v
 ```
 
