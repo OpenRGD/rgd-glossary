@@ -11,7 +11,7 @@ Parent PR #2: `8d432b31990eb50a4273fab869d0a13a5a31b528`; frozen review blob `6a
 | Direct partial/context/limiting evidence observed | 19 |
 | Indexed evidence only | 5 |
 | Exact evidence not yet located in this pass | 53 |
-| Claim evidence observations | 54 |
+| Claim evidence observations | 53 |
 | Supplemental source candidates (including SKOS) | 6 |
 | Relation proposals triaged | 13 |
 | Route authority records | 6 |

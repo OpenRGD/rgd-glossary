@@ -17,7 +17,7 @@
         "unlocated": 53,
         "indexed_only": 5
       },
-      "evidence_observations": 54,
+      "evidence_observations": 53,
       "supplemental_sources": 6,
       "edge_triage": {
         "evidence_pending": 6,
@@ -1688,17 +1688,6 @@
           "assessment": "supports_core",
           "observation": "OpenVLA demonstrates a learned policy combining language/visual components and robot demonstrations.",
           "limitation": "One representative model; general scope and additional inputs are also checked against the existing editorial VLA page.",
-          "access": "direct_html",
-          "observed_on": "2026-12-22"
-        },
-        {
-          "source_id": "R032",
-          "url": "https://openrgd.org/vla",
-          "version": "Existing OpenRGD explainer, last verified 2026-09-27 on page",
-          "locator": "Opening definition",
-          "assessment": "context_only",
-          "observation": "The existing editorial page describes visual and language conditioning, optional robot state and action representation.",
-          "limitation": "Own ecosystem source is not independent scientific support; route consistency only.",
           "access": "direct_html",
           "observed_on": "2026-12-22"
         }
