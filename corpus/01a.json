@@ -1,0 +1,2018 @@
+{
+  "terms": [
+    {
+      "id": "G001",
+      "discipline": "Mechanics & kinematics",
+      "term": "Link",
+      "alias_text": "",
+      "definition": "A part of a robot treated as a single rigid body in a kinematic model.",
+      "example": "Model the upper arm as one link between shoulder and elbow.",
+      "related_ids": [
+        "G002",
+        "G013"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G002",
+      "discipline": "Mechanics & kinematics",
+      "term": "Joint",
+      "alias_text": "",
+      "definition": "A connection between links that constrains their relative motion.",
+      "example": "A revolute elbow allows rotation about one axis.",
+      "related_ids": [
+        "G001",
+        "G003",
+        "G011",
+        "G023"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G003",
+      "discipline": "Mechanics & kinematics",
+      "term": "Degree of Freedom",
+      "alias_text": "DoF",
+      "definition": "One independent coordinate needed to describe a configuration locally.",
+      "example": "A freely moving rigid body in three dimensions has six degrees of freedom.",
+      "related_ids": [
+        "G002",
+        "G006",
+        "G009"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G004",
+      "discipline": "Mechanics & kinematics",
+      "term": "Reference Frame",
+      "alias_text": "Coordinate frame",
+      "definition": "An origin and ordered axes used to express positions, directions and orientations.",
+      "example": "Transform the camera coordinates of a cup into the robot base frame before reaching.",
+      "related_ids": [
+        "G005",
+        "G031",
+        "G036"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G005",
+      "discipline": "Mechanics & kinematics",
+      "term": "Pose",
+      "alias_text": "",
+      "definition": "The position and orientation of a body relative to a reference frame.",
+      "example": "Two gripper poses can share a position but differ by a quarter turn.",
+      "related_ids": [
+        "G004",
+        "G008",
+        "G036",
+        "G051"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G006",
+      "discipline": "Mechanics & kinematics",
+      "term": "Configuration Space",
+      "alias_text": "C-space",
+      "definition": "The set of all possible robot configurations under the chosen kinematic constraints.",
+      "example": "Each point for a two-joint planar arm encodes a pair of joint angles.",
+      "related_ids": [
+        "G003",
+        "G007",
+        "G041",
+        "G044",
+        "G045"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G007",
+      "discipline": "Mechanics & kinematics",
+      "term": "Workspace",
+      "alias_text": "",
+      "definition": "The set of end-effector positions or poses a robot can reach under stated constraints.",
+      "example": "A shelf lies inside the position workspace, but a vertical approach may still be impossible.",
+      "related_ids": [
+        "G006",
+        "G009",
+        "G051"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G008",
+      "discipline": "Mechanics & kinematics",
+      "term": "Forward Kinematics",
+      "alias_text": "FK",
+      "definition": "The mapping from joint coordinates to the pose of a link or tool.",
+      "example": "Use six encoder readings to compute the gripper pose.",
+      "related_ids": [
+        "G005",
+        "G009",
+        "G023",
+        "G030"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G009",
+      "discipline": "Mechanics & kinematics",
+      "term": "Inverse Kinematics",
+      "alias_text": "IK",
+      "definition": "The problem of finding configurations that realize a requested pose or spatial constraint.",
+      "example": "An arm may reach the same target with the elbow above or below the wrist.",
+      "related_ids": [
+        "G003",
+        "G007",
+        "G008",
+        "G010",
+        "G044"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G010",
+      "discipline": "Mechanics & kinematics",
+      "term": "Jacobian",
+      "alias_text": "Robot Jacobian",
+      "definition": "A configuration-dependent matrix mapping joint rates to a chosen task velocity.",
+      "example": "Near a singularity, a small tool velocity may require large joint rates.",
+      "related_ids": [
+        "G009",
+        "G012",
+        "G019"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G011",
+      "discipline": "Actuation & control",
+      "term": "Actuator",
+      "alias_text": "",
+      "definition": "A device that converts supplied energy into mechanical motion or effort.",
+      "example": "An electric motor applies torque through a knee gearbox.",
+      "related_ids": [
+        "G002",
+        "G012",
+        "G023"
+      ],
+      "reference_ids": [
+        "R002",
+        "R001"
+      ]
+    },
+    {
+      "id": "G012",
+      "discipline": "Actuation & control",
+      "term": "Torque",
+      "alias_text": "",
+      "definition": "A moment of force about a point or axis, usually expressed in newton metres.",
+      "example": "A perpendicular 10 N force acting at 0.2 m produces a 2 N·m moment.",
+      "related_ids": [
+        "G010",
+        "G011",
+        "G013",
+        "G054",
+        "G058"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G013",
+      "discipline": "Actuation & control",
+      "term": "Robot Dynamics",
+      "alias_text": "Dynamics",
+      "definition": "The relationships among motion, inertia and applied forces or torques in a robot.",
+      "example": "Estimate the torque needed to accelerate an arm while carrying a payload.",
+      "related_ids": [
+        "G001",
+        "G012",
+        "G015",
+        "G046",
+        "G095"
+      ],
+      "reference_ids": [
+        "R001",
+        "R003"
+      ]
+    },
+    {
+      "id": "G014",
+      "discipline": "Actuation & control",
+      "term": "Feedback Control",
+      "alias_text": "Closed-loop control",
+      "definition": "Control that uses measured or estimated output or state to update commands.",
+      "example": "A wheel controller increases motor effort after detecting a speed drop.",
+      "related_ids": [
+        "G015",
+        "G016",
+        "G017",
+        "G020",
+        "G026",
+        "G057",
+        "G063",
+        "G085"
+      ],
+      "reference_ids": [
+        "R001",
+        "R004"
+      ]
+    },
+    {
+      "id": "G015",
+      "discipline": "Actuation & control",
+      "term": "Feedforward Control",
+      "alias_text": "",
+      "definition": "Control action computed from a reference, model or known disturbance before a tracking error is observed.",
+      "example": "Command a predicted gravity-compensation torque along a planned lift.",
+      "related_ids": [
+        "G013",
+        "G014",
+        "G043"
+      ],
+      "reference_ids": [
+        "R001",
+        "R005"
+      ]
+    },
+    {
+      "id": "G016",
+      "discipline": "Actuation & control",
+      "term": "Proportional–Integral–Derivative Control",
+      "alias_text": "PID · PID control",
+      "definition": "Feedback that combines terms based on current error, accumulated error and the rate of error change.",
+      "example": "A joint servo integrates persistent position error to compensate for a steady load.",
+      "related_ids": [
+        "G014",
+        "G020",
+        "G023"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G017",
+      "discipline": "Actuation & control",
+      "term": "Impedance Control",
+      "alias_text": "",
+      "definition": "Control that shapes how motion responds to external effort through a desired mechanical relationship.",
+      "example": "Make a gripper yield like a damped spring when it touches a surface.",
+      "related_ids": [
+        "G014",
+        "G051",
+        "G055",
+        "G058"
+      ],
+      "reference_ids": [
+        "R005",
+        "R001"
+      ]
+    },
+    {
+      "id": "G018",
+      "discipline": "Actuation & control",
+      "term": "Model Predictive Control",
+      "alias_text": "MPC",
+      "definition": "Control that repeatedly optimizes a predicted trajectory over a finite horizon and executes its first part.",
+      "example": "A biped replans its next steps as its estimated balance changes.",
+      "related_ids": [
+        "G046",
+        "G049",
+        "G069",
+        "G079",
+        "G080"
+      ],
+      "reference_ids": [
+        "R003",
+        "R006"
+      ]
+    },
+    {
+      "id": "G019",
+      "discipline": "Actuation & control",
+      "term": "Whole-Body Control",
+      "alias_text": "WBC",
+      "definition": "Coordinated control of multiple body parts to satisfy tasks and physical constraints together.",
+      "example": "A humanoid reaches with one arm while adjusting the trunk and maintaining foot contacts.",
+      "related_ids": [
+        "G010",
+        "G047",
+        "G049",
+        "G050"
+      ],
+      "reference_ids": [
+        "R007",
+        "R002"
+      ]
+    },
+    {
+      "id": "G020",
+      "discipline": "Actuation & control",
+      "term": "Control Frequency",
+      "alias_text": "Control rate",
+      "definition": "The number of command updates a control loop performs per second.",
+      "example": "At a regular 200 Hz, the controller updates every 5 ms.",
+      "related_ids": [
+        "G014",
+        "G016",
+        "G043",
+        "G069"
+      ],
+      "reference_ids": [
+        "R008"
+      ]
+    },
+    {
+      "id": "G021",
+      "discipline": "Sensing & state estimation",
+      "term": "Proprioception",
+      "alias_text": "",
+      "definition": "Sensing the state of the robot’s own body, including joint motion and internal effort.",
+      "example": "Joint angle measurements let an arm track its posture in darkness.",
+      "related_ids": [
+        "G022",
+        "G023",
+        "G030"
+      ],
+      "reference_ids": [
+        "R009",
+        "R010"
+      ]
+    },
+    {
+      "id": "G022",
+      "discipline": "Sensing & state estimation",
+      "term": "Exteroception",
+      "alias_text": "",
+      "definition": "Sensing properties of the environment through signals such as light, range or contact.",
+      "example": "A depth camera detects the edge of a table ahead of the robot.",
+      "related_ids": [
+        "G021",
+        "G032",
+        "G040",
+        "G056"
+      ],
+      "reference_ids": [
+        "R011",
+        "R009"
+      ]
+    },
+    {
+      "id": "G023",
+      "discipline": "Sensing & state estimation",
+      "term": "Encoder",
+      "alias_text": "Position encoder",
+      "definition": "A sensor that converts linear or angular motion into signals from which position or displacement can be inferred.",
+      "example": "A wheel encoder counts increments while a mobile robot travels.",
+      "related_ids": [
+        "G002",
+        "G008",
+        "G011",
+        "G016",
+        "G021",
+        "G027"
+      ],
+      "reference_ids": [
+        "R002",
+        "R001"
+      ]
+    },
+    {
+      "id": "G024",
+      "discipline": "Sensing & state estimation",
+      "term": "Inertial Measurement Unit",
+      "alias_text": "IMU",
+      "definition": "A sensor assembly that typically measures angular velocity and specific force along multiple axes.",
+      "example": "Fuse gyroscope readings with accelerometer measurements to estimate trunk tilt.",
+      "related_ids": [
+        "G025",
+        "G047"
+      ],
+      "reference_ids": [
+        "R012",
+        "R002"
+      ]
+    },
+    {
+      "id": "G025",
+      "discipline": "Sensing & state estimation",
+      "term": "Sensor Fusion",
+      "alias_text": "",
+      "definition": "Combining information from multiple sensing channels while accounting for their uncertainty and dependencies.",
+      "example": "Wheel readings constrain short-term motion while a camera helps correct drift.",
+      "related_ids": [
+        "G024",
+        "G026",
+        "G027",
+        "G028"
+      ],
+      "reference_ids": [
+        "R012",
+        "R013"
+      ]
+    },
+    {
+      "id": "G026",
+      "discipline": "Sensing & state estimation",
+      "term": "State Estimation",
+      "alias_text": "",
+      "definition": "Inferring relevant system variables from observations and a model of how the system evolves.",
+      "example": "Estimate joint velocity from noisy position samples.",
+      "related_ids": [
+        "G014",
+        "G025",
+        "G027",
+        "G029",
+        "G037",
+        "G062",
+        "G095"
+      ],
+      "reference_ids": [
+        "R004",
+        "R013"
+      ]
+    },
+    {
+      "id": "G027",
+      "discipline": "Sensing & state estimation",
+      "term": "Odometry",
+      "alias_text": "",
+      "definition": "Estimating relative motion by accumulating incremental motion measurements over time.",
+      "example": "A rover integrates wheel rotations and gradually drifts from its actual position.",
+      "related_ids": [
+        "G023",
+        "G025",
+        "G026",
+        "G037"
+      ],
+      "reference_ids": [
+        "R012",
+        "R014"
+      ]
+    },
+    {
+      "id": "G028",
+      "discipline": "Sensing & state estimation",
+      "term": "Uncertainty",
+      "alias_text": "",
+      "definition": "Limited knowledge about a quantity or outcome, represented for example by bounds or a probability distribution.",
+      "example": "A range estimate carries an interval that widens with distance.",
+      "related_ids": [
+        "G025",
+        "G029",
+        "G088",
+        "G100"
+      ],
+      "reference_ids": [
+        "R015",
+        "R013"
+      ]
+    },
+    {
+      "id": "G029",
+      "discipline": "Sensing & state estimation",
+      "term": "Belief State",
+      "alias_text": "",
+      "definition": "A representation of what is known about the current state given the history of observations and actions, often a probability distribution.",
+      "example": "After losing sight of a cup, a robot retains several plausible locations.",
+      "related_ids": [
+        "G026",
+        "G028",
+        "G038",
+        "G040",
+        "G077",
+        "G084",
+        "G090"
+      ],
+      "reference_ids": [
+        "R015"
+      ]
+    },
+    {
+      "id": "G030",
+      "discipline": "Sensing & state estimation",
+      "term": "Body Schema",
+      "alias_text": "",
+      "definition": "An action-oriented representation of the body and its spatial or sensorimotor relationships.",
+      "example": "After attaching a longer tool, a robot updates its estimate of where the tip will move.",
+      "related_ids": [
+        "G008",
+        "G021",
+        "G071",
+        "G095"
+      ],
+      "reference_ids": [
+        "R010",
+        "R009"
+      ]
+    },
+    {
+      "id": "G031",
+      "discipline": "Perception & mapping",
+      "term": "Camera Calibration",
+      "alias_text": "",
+      "definition": "Estimating parameters that relate scene geometry to image measurements, including lens effects and relevant camera poses.",
+      "example": "Use images of a known pattern to estimate focal length and distortion.",
+      "related_ids": [
+        "G004",
+        "G032",
+        "G033",
+        "G034"
+      ],
+      "reference_ids": [
+        "R016"
+      ]
+    },
+    {
+      "id": "G032",
+      "discipline": "Perception & mapping",
+      "term": "Stereo Vision",
+      "alias_text": "",
+      "definition": "Recovering spatial information by matching observations from two viewpoints with known relative geometry.",
+      "example": "A robot uses left and right cameras to estimate a cup’s distance.",
+      "related_ids": [
+        "G022",
+        "G031",
+        "G033",
+        "G034"
+      ],
+      "reference_ids": [
+        "R017"
+      ]
+    },
+    {
+      "id": "G033",
+      "discipline": "Perception & mapping",
+      "term": "Disparity",
+      "alias_text": "Stereo disparity",
+      "definition": "The difference in image coordinates of matching points in two views, usually horizontal after stereo rectification.",
+      "example": "For a fixed rectified stereo pair, doubling positive disparity halves the estimated depth.",
+      "related_ids": [
+        "G031",
+        "G032",
+        "G034"
+      ],
+      "reference_ids": [
+        "R017"
+      ]
+    },
+    {
+      "id": "G034",
+      "discipline": "Perception & mapping",
+      "term": "Depth Map",
+      "alias_text": "",
+      "definition": "An image-aligned array recording depth for visible scene points under a specified depth convention.",
+      "example": "A robot converts valid pixel depths to 3D points using camera intrinsics.",
+      "related_ids": [
+        "G031",
+        "G032",
+        "G033",
+        "G035",
+        "G075"
+      ],
+      "reference_ids": [
+        "R017",
+        "R011"
+      ]
+    },
+    {
+      "id": "G035",
+      "discipline": "Perception & mapping",
+      "term": "Point Cloud",
+      "alias_text": "",
+      "definition": "A collection of points in a coordinate frame sampling visible surfaces or spatial structure.",
+      "example": "Combine depth samples from two views to represent a bin rim.",
+      "related_ids": [
+        "G034",
+        "G036",
+        "G044"
+      ],
+      "reference_ids": [
+        "R018",
+        "R011"
+      ]
+    },
+    {
+      "id": "G036",
+      "discipline": "Perception & mapping",
+      "term": "Registration",
+      "alias_text": "Point cloud registration",
+      "definition": "Estimating a transformation that aligns overlapping data in a common frame.",
+      "example": "Align two scans of a shelf using corresponding surface points.",
+      "related_ids": [
+        "G004",
+        "G005",
+        "G035",
+        "G037"
+      ],
+      "reference_ids": [
+        "R018"
+      ]
+    },
+    {
+      "id": "G037",
+      "discipline": "Perception & mapping",
+      "term": "Simultaneous Localization and Mapping",
+      "alias_text": "SLAM",
+      "definition": "Estimating the robot’s trajectory or pose while building a map of an initially uncertain environment.",
+      "example": "A robot revisits a corridor and uses the match to revise earlier pose estimates.",
+      "related_ids": [
+        "G026",
+        "G027",
+        "G036",
+        "G038"
+      ],
+      "reference_ids": [
+        "R014"
+      ]
+    },
+    {
+      "id": "G038",
+      "discipline": "Perception & mapping",
+      "term": "Active Perception",
+      "alias_text": "",
+      "definition": "Choosing actions to collect information that matters for a task.",
+      "example": "Move sideways to see the handle hidden behind a mug.",
+      "related_ids": [
+        "G029",
+        "G037",
+        "G039",
+        "G040",
+        "G078",
+        "G089"
+      ],
+      "reference_ids": [
+        "R019",
+        "R020"
+      ]
+    },
+    {
+      "id": "G039",
+      "discipline": "Perception & mapping",
+      "term": "Next Best View",
+      "alias_text": "NBV · Next-best-view",
+      "definition": "A sensing pose chosen to maximize a defined expected benefit subject to constraints such as travel cost.",
+      "example": "Select the reachable view most likely to reveal an unseen surface.",
+      "related_ids": [
+        "G038",
+        "G040",
+        "G041"
+      ],
+      "reference_ids": [
+        "R019",
+        "R020"
+      ]
+    },
+    {
+      "id": "G040",
+      "discipline": "Perception & mapping",
+      "term": "Occlusion",
+      "alias_text": "",
+      "definition": "Loss of visibility when another surface blocks the line of sight to a target.",
+      "example": "A gripper hides the object it holds from the wrist camera.",
+      "related_ids": [
+        "G022",
+        "G029",
+        "G038",
+        "G039"
+      ],
+      "reference_ids": [
+        "R019"
+      ]
+    },
+    {
+      "id": "G041",
+      "discipline": "Planning & locomotion",
+      "term": "Motion Planning",
+      "alias_text": "",
+      "definition": "Finding a feasible motion from an initial state to a goal while respecting constraints.",
+      "example": "Plan a collision-free reach around a partition to a target grasp.",
+      "related_ids": [
+        "G006",
+        "G039",
+        "G042",
+        "G044",
+        "G046"
+      ],
+      "reference_ids": [
+        "R021",
+        "R001"
+      ]
+    },
+    {
+      "id": "G042",
+      "discipline": "Planning & locomotion",
+      "term": "Path",
+      "alias_text": "",
+      "definition": "A geometric sequence or curve of configurations with no prescribed timing.",
+      "example": "The same route around a shelf can be followed at different speeds.",
+      "related_ids": [
+        "G041",
+        "G043",
+        "G045"
+      ],
+      "reference_ids": [
+        "R001",
+        "R021"
+      ]
+    },
+    {
+      "id": "G043",
+      "discipline": "Planning & locomotion",
+      "term": "Trajectory",
+      "alias_text": "",
+      "definition": "A time-indexed specification of states or configurations, sometimes paired with control inputs.",
+      "example": "A pick trajectory specifies when the gripper reaches each waypoint.",
+      "related_ids": [
+        "G015",
+        "G020",
+        "G042",
+        "G046",
+        "G049"
+      ],
+      "reference_ids": [
+        "R021",
+        "R001"
+      ]
+    },
+    {
+      "id": "G044",
+      "discipline": "Planning & locomotion",
+      "term": "Collision Checking",
+      "alias_text": "",
+      "definition": "Testing whether modeled bodies intersect or violate a specified clearance at a configuration or along a motion.",
+      "example": "Check the robot against itself and the table between consecutive waypoints.",
+      "related_ids": [
+        "G006",
+        "G009",
+        "G035",
+        "G041",
+        "G045"
+      ],
+      "reference_ids": [
+        "R021"
+      ]
+    },
+    {
+      "id": "G045",
+      "discipline": "Planning & locomotion",
+      "term": "Sampling-Based Planning",
+      "alias_text": "",
+      "definition": "Planning that explores a space by drawing samples and testing feasible connections between them.",
+      "example": "A rapidly exploring random tree extends toward sampled arm configurations.",
+      "related_ids": [
+        "G006",
+        "G042",
+        "G044",
+        "G046"
+      ],
+      "reference_ids": [
+        "R001",
+        "R011"
+      ]
+    },
+    {
+      "id": "G046",
+      "discipline": "Planning & locomotion",
+      "term": "Trajectory Optimization",
+      "alias_text": "",
+      "definition": "Choosing a time-dependent motion to minimize a cost subject to constraints.",
+      "example": "Minimize joint effort while meeting a tool pose deadline and avoiding a wall.",
+      "related_ids": [
+        "G013",
+        "G018",
+        "G041",
+        "G043",
+        "G045"
+      ],
+      "reference_ids": [
+        "R003",
+        "R011"
+      ]
+    },
+    {
+      "id": "G047",
+      "discipline": "Planning & locomotion",
+      "term": "Center of Mass",
+      "alias_text": "CoM · Centre of mass",
+      "definition": "The mass-weighted average position of a system’s constituent parts.",
+      "example": "Carrying a box shifts the combined center of mass of the robot and load.",
+      "related_ids": [
+        "G019",
+        "G024",
+        "G048",
+        "G049"
+      ],
+      "reference_ids": [
+        "R006",
+        "R001"
+      ]
+    },
+    {
+      "id": "G048",
+      "discipline": "Planning & locomotion",
+      "term": "Support Polygon",
+      "alias_text": "",
+      "definition": "For coplanar contacts, the convex hull of the points that support the robot.",
+      "example": "In a double-support stance the polygon spans both feet and the gap between them.",
+      "related_ids": [
+        "G047",
+        "G049",
+        "G050"
+      ],
+      "reference_ids": [
+        "R007",
+        "R006"
+      ]
+    },
+    {
+      "id": "G049",
+      "discipline": "Planning & locomotion",
+      "term": "Zero Moment Point",
+      "alias_text": "ZMP",
+      "definition": "A point on the support plane where the horizontal components of the resultant contact moment vanish, when defined.",
+      "example": "A walking controller plans the ZMP inside the support region under its contact assumptions.",
+      "related_ids": [
+        "G018",
+        "G019",
+        "G043",
+        "G047",
+        "G048"
+      ],
+      "reference_ids": [
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "G050",
+      "discipline": "Planning & locomotion",
+      "term": "Loco-Manipulation",
+      "alias_text": "Locomanipulation",
+      "definition": "Coordinating locomotion with manipulation to accomplish a shared task.",
+      "example": "A humanoid takes a step while pulling a heavy door open.",
+      "related_ids": [
+        "G019",
+        "G048",
+        "G051",
+        "G060"
+      ],
+      "reference_ids": [
+        "R022",
+        "R007"
+      ]
+    },
+    {
+      "id": "G051",
+      "discipline": "Grasping & manipulation",
+      "term": "End Effector",
+      "alias_text": "End-effector",
+      "definition": "The part of a robot that acts directly on the task environment, often mounted at the end of an arm.",
+      "example": "Exchange a parallel gripper for a suction tool.",
+      "related_ids": [
+        "G005",
+        "G007",
+        "G017",
+        "G050",
+        "G052"
+      ],
+      "reference_ids": [
+        "R001",
+        "R011"
+      ]
+    },
+    {
+      "id": "G052",
+      "discipline": "Grasping & manipulation",
+      "term": "Gripper",
+      "alias_text": "",
+      "definition": "An end effector designed to acquire, hold and release objects.",
+      "example": "Two parallel fingers close around the sides of a block.",
+      "related_ids": [
+        "G051",
+        "G053",
+        "G057"
+      ],
+      "reference_ids": [
+        "R011",
+        "R023"
+      ]
+    },
+    {
+      "id": "G053",
+      "discipline": "Grasping & manipulation",
+      "term": "Grasp",
+      "alias_text": "",
+      "definition": "A contact arrangement through which a robot holds or constrains an object.",
+      "example": "Pinch a pen near its center to reduce the moment due to gravity.",
+      "related_ids": [
+        "G052",
+        "G054",
+        "G059",
+        "G087"
+      ],
+      "reference_ids": [
+        "R001",
+        "R011"
+      ]
+    },
+    {
+      "id": "G054",
+      "discipline": "Grasping & manipulation",
+      "term": "Force Closure",
+      "alias_text": "",
+      "definition": "A property of a grasp that can resist disturbances in every wrench direction under the assumed contact model, ignoring limits on force magnitude.",
+      "example": "Check whether frictional contacts can resist disturbances in all translation and rotation directions.",
+      "related_ids": [
+        "G012",
+        "G053",
+        "G055"
+      ],
+      "reference_ids": [
+        "R001"
+      ]
+    },
+    {
+      "id": "G055",
+      "discipline": "Grasping & manipulation",
+      "term": "Friction Cone",
+      "alias_text": "",
+      "definition": "The set of contact forces consistent with sticking under the Coulomb point-contact model.",
+      "example": "A larger friction coefficient widens the range of tangential loads possible at a given normal force.",
+      "related_ids": [
+        "G017",
+        "G054",
+        "G057"
+      ],
+      "reference_ids": [
+        "R001",
+        "R005"
+      ]
+    },
+    {
+      "id": "G056",
+      "discipline": "Grasping & manipulation",
+      "term": "Tactile Sensing",
+      "alias_text": "",
+      "definition": "Measuring local physical interactions through contact with a sensing surface.",
+      "example": "Fingertip sensors reveal which part of a curved object is touching the hand.",
+      "related_ids": [
+        "G022",
+        "G057",
+        "G058",
+        "G059",
+        "G087"
+      ],
+      "reference_ids": [
+        "R023",
+        "R024"
+      ]
+    },
+    {
+      "id": "G057",
+      "discipline": "Grasping & manipulation",
+      "term": "Slip Detection",
+      "alias_text": "",
+      "definition": "Identifying relative tangential motion at a contact from sensor measurements.",
+      "example": "Detect a cup beginning to slide between fingertips during a lift.",
+      "related_ids": [
+        "G014",
+        "G052",
+        "G055",
+        "G056",
+        "G058"
+      ],
+      "reference_ids": [
+        "R023"
+      ]
+    },
+    {
+      "id": "G058",
+      "discipline": "Grasping & manipulation",
+      "term": "Force Integration",
+      "alias_text": "Force feedback integration",
+      "definition": "In manipulation policies, the incorporation of force or torque measurements into action selection or control.",
+      "example": "Compare a single wrist-force reading with a recent sequence of readings during insertion.",
+      "related_ids": [
+        "G012",
+        "G017",
+        "G056",
+        "G057",
+        "G061",
+        "G078"
+      ],
+      "reference_ids": [
+        "R025",
+        "R005"
+      ]
+    },
+    {
+      "id": "G059",
+      "discipline": "Grasping & manipulation",
+      "term": "Dexterous Manipulation",
+      "alias_text": "",
+      "definition": "Skilled control of object motion through coordinated contact changes, often involving several fingers.",
+      "example": "Rotate a tool within the hand while maintaining support.",
+      "related_ids": [
+        "G053",
+        "G056",
+        "G060"
+      ],
+      "reference_ids": [
+        "R024",
+        "R011"
+      ]
+    },
+    {
+      "id": "G060",
+      "discipline": "Grasping & manipulation",
+      "term": "Bimanual Manipulation",
+      "alias_text": "",
+      "definition": "Coordinated use of two hands or arms on a task.",
+      "example": "One gripper stabilizes a container while the other removes its lid.",
+      "related_ids": [
+        "G050",
+        "G059",
+        "G067",
+        "G087"
+      ],
+      "reference_ids": [
+        "R026"
+      ]
+    },
+    {
+      "id": "G061",
+      "discipline": "Robot learning",
+      "term": "Policy",
+      "alias_text": "",
+      "definition": "A rule or model that maps available information to an action or a distribution over actions.",
+      "example": "A grasp policy selects a gripper motion from the image and arm state.",
+      "related_ids": [
+        "G058",
+        "G062",
+        "G063",
+        "G065",
+        "G067",
+        "G070",
+        "G078",
+        "G099"
+      ],
+      "reference_ids": [
+        "R027"
+      ]
+    },
+    {
+      "id": "G062",
+      "discipline": "Robot learning",
+      "term": "Observation",
+      "alias_text": "",
+      "definition": "Information available to an agent at a decision step, which may reveal only part of the underlying state.",
+      "example": "The input includes a wrist image and joint angles but omits the object’s mass.",
+      "related_ids": [
+        "G026",
+        "G061",
+        "G068",
+        "G075",
+        "G077",
+        "G090"
+      ],
+      "reference_ids": [
+        "R027",
+        "R015"
+      ]
+    },
+    {
+      "id": "G063",
+      "discipline": "Robot learning",
+      "term": "Action",
+      "alias_text": "",
+      "definition": "A choice issued by an agent through its control interface at a decision step.",
+      "example": "Command a small tool displacement that a lower-level controller tracks.",
+      "related_ids": [
+        "G014",
+        "G061",
+        "G069"
+      ],
+      "reference_ids": [
+        "R027",
+        "R026"
+      ]
+    },
+    {
+      "id": "G064",
+      "discipline": "Robot learning",
+      "term": "Reward",
+      "alias_text": "",
+      "definition": "A scalar feedback signal used to specify what a learning agent should favor over time.",
+      "example": "Award a positive value when an object reaches its assigned bin.",
+      "related_ids": [
+        "G065",
+        "G090",
+        "G098"
+      ],
+      "reference_ids": [
+        "R027"
+      ]
+    },
+    {
+      "id": "G065",
+      "discipline": "Robot learning",
+      "term": "Reinforcement Learning",
+      "alias_text": "RL",
+      "definition": "Learning behavior from interaction by seeking to maximize expected cumulative reward.",
+      "example": "A simulated walker improves its balance through repeated trials.",
+      "related_ids": [
+        "G061",
+        "G064",
+        "G094"
+      ],
+      "reference_ids": [
+        "R027",
+        "R003"
+      ]
+    },
+    {
+      "id": "G066",
+      "discipline": "Robot learning",
+      "term": "Imitation Learning",
+      "alias_text": "IL",
+      "definition": "Learning behavior from examples provided by a demonstrator.",
+      "example": "Use recorded human-guided insertions to train a robot arm.",
+      "related_ids": [
+        "G067",
+        "G068",
+        "G086"
+      ],
+      "reference_ids": [
+        "R028",
+        "R026"
+      ]
+    },
+    {
+      "id": "G067",
+      "discipline": "Robot learning",
+      "term": "Behavior Cloning",
+      "alias_text": "BC · Behaviour cloning",
+      "definition": "An imitation learning method that trains a policy to predict demonstrated actions from the corresponding inputs.",
+      "example": "Fit a model to reproduce gripper commands from recorded observations.",
+      "related_ids": [
+        "G060",
+        "G061",
+        "G066",
+        "G099"
+      ],
+      "reference_ids": [
+        "R029",
+        "R028"
+      ]
+    },
+    {
+      "id": "G068",
+      "discipline": "Robot learning",
+      "term": "Demonstration",
+      "alias_text": "Expert demonstration",
+      "definition": "An example of how to perform a task, often recorded as a sequence of observations and actions.",
+      "example": "Record camera images and joint targets while an operator folds a cloth.",
+      "related_ids": [
+        "G062",
+        "G066",
+        "G082"
+      ],
+      "reference_ids": [
+        "R026",
+        "R028"
+      ]
+    },
+    {
+      "id": "G069",
+      "discipline": "Robot learning",
+      "term": "Action Chunking",
+      "alias_text": "",
+      "definition": "Predicting several consecutive actions together as a single output sequence.",
+      "example": "Predict ten joint targets, execute the first two, then update the prediction.",
+      "related_ids": [
+        "G018",
+        "G020",
+        "G063",
+        "G070",
+        "G074"
+      ],
+      "reference_ids": [
+        "R026",
+        "R030"
+      ]
+    },
+    {
+      "id": "G070",
+      "discipline": "Robot learning",
+      "term": "Diffusion Policy",
+      "alias_text": "",
+      "definition": "A policy that generates actions by iteratively denoising samples conditioned on observations.",
+      "example": "Generate a short trajectory that passes either side of an obstacle.",
+      "related_ids": [
+        "G061",
+        "G069",
+        "G078"
+      ],
+      "reference_ids": [
+        "R030"
+      ]
+    },
+    {
+      "id": "G071",
+      "discipline": "Embodied AI & predictive models",
+      "term": "Embodied AI",
+      "alias_text": "Embodied artificial intelligence",
+      "definition": "The study and design of agents whose intelligence develops or operates through sensing and acting in an environment.",
+      "example": "A mobile robot changes viewpoint to locate an object before reaching for it.",
+      "related_ids": [
+        "G030",
+        "G072",
+        "G076"
+      ],
+      "reference_ids": [
+        "R031"
+      ]
+    },
+    {
+      "id": "G072",
+      "discipline": "Embodied AI & predictive models",
+      "term": "Vision-Language-Action Model",
+      "alias_text": "VLA · VLA model",
+      "definition": "A model that uses visual observations and language to generate robot actions.",
+      "example": "Given an image and a request to pick up the blue cup, predict gripper motions.",
+      "related_ids": [
+        "G071",
+        "G074",
+        "G076",
+        "G078"
+      ],
+      "reference_ids": [
+        "R032"
+      ]
+    },
+    {
+      "id": "G073",
+      "discipline": "Embodied AI & predictive models",
+      "term": "World Model",
+      "alias_text": "",
+      "definition": "A model of how an environment evolves, often predicting consequences of candidate actions.",
+      "example": "Predict where a block will move if the gripper pushes it from the left.",
+      "related_ids": [
+        "G074",
+        "G075",
+        "G077",
+        "G079"
+      ],
+      "reference_ids": [
+        "R033"
+      ]
+    },
+    {
+      "id": "G074",
+      "discipline": "Embodied AI & predictive models",
+      "term": "World Action Model",
+      "alias_text": "WAM · World-Action Model",
+      "definition": "In this glossary, a model that learns to generate actions together with predictions of future observations or states. Architectures differ in how the two outputs interact.",
+      "example": "A model trained on tabletop video predicts the next arm motions and the resulting scene.",
+      "related_ids": [
+        "G069",
+        "G072",
+        "G073",
+        "G075"
+      ],
+      "reference_ids": [
+        "R034",
+        "R035"
+      ]
+    },
+    {
+      "id": "G075",
+      "discipline": "Embodied AI & predictive models",
+      "term": "Future Supervision",
+      "alias_text": "",
+      "definition": "Using later observations or derived future states as learning targets during training.",
+      "example": "Train a model to predict future depth alongside the next motion and evaluate each output separately.",
+      "related_ids": [
+        "G034",
+        "G062",
+        "G073",
+        "G074",
+        "G080"
+      ],
+      "reference_ids": [
+        "R036",
+        "R037"
+      ]
+    },
+    {
+      "id": "G076",
+      "discipline": "Embodied AI & predictive models",
+      "term": "Robot-Use Agent",
+      "alias_text": "RUA · Robot-use agents",
+      "definition": "An agent that operates a robot through a set of tools or interfaces, using feedback to decide what to do next.",
+      "example": "An agent inspects an image, calls a grasp routine and checks whether the object moved.",
+      "related_ids": [
+        "G071",
+        "G072",
+        "G089"
+      ],
+      "reference_ids": [
+        "R038"
+      ]
+    },
+    {
+      "id": "G077",
+      "discipline": "Embodied AI & predictive models",
+      "term": "Latent State",
+      "alias_text": "",
+      "definition": "An internal variable representing aspects of the underlying system that are not observed directly.",
+      "example": "Compress a sequence of images into a state used to predict object motion.",
+      "related_ids": [
+        "G029",
+        "G062",
+        "G073"
+      ],
+      "reference_ids": [
+        "R033",
+        "R015"
+      ]
+    },
+    {
+      "id": "G078",
+      "discipline": "Embodied AI & predictive models",
+      "term": "Visuomotor Policy",
+      "alias_text": "",
+      "definition": "A policy that uses visual input to choose motor actions, possibly together with other observations.",
+      "example": "A controller updates its reaching direction from the current image of a target.",
+      "related_ids": [
+        "G038",
+        "G058",
+        "G061",
+        "G070",
+        "G072"
+      ],
+      "reference_ids": [
+        "R030",
+        "R032"
+      ]
+    },
+    {
+      "id": "G079",
+      "discipline": "Embodied AI & predictive models",
+      "term": "Rollout",
+      "alias_text": "",
+      "definition": "A sequence produced by running a policy or action sequence in a real, simulated or learned environment.",
+      "example": "Compare predicted outcomes of three candidate pushes before selecting one.",
+      "related_ids": [
+        "G018",
+        "G073",
+        "G080",
+        "G098"
+      ],
+      "reference_ids": [
+        "R027",
+        "R033"
+      ]
+    },
+    {
+      "id": "G080",
+      "discipline": "Embodied AI & predictive models",
+      "term": "Prediction Horizon",
+      "alias_text": "",
+      "definition": "The time span or number of future steps covered by a prediction.",
+      "example": "At one predicted step every 50 ms, a 20-step forecast covers one second.",
+      "related_ids": [
+        "G018",
+        "G075",
+        "G079"
+      ],
+      "reference_ids": [
+        "R003",
+        "R036"
+      ]
+    },
+    {
+      "id": "G081",
+      "discipline": "Human interaction & autonomy",
+      "term": "Human–Robot Interaction",
+      "alias_text": "HRI · Human-robot interaction",
+      "definition": "The study and design of how people and robots communicate, coordinate and affect one another.",
+      "example": "Measure how a robot’s approach speed changes a person’s readiness to accept a tool.",
+      "related_ids": [
+        "G083",
+        "G087"
+      ],
+      "reference_ids": [
+        "R039",
+        "R040"
+      ]
+    },
+    {
+      "id": "G082",
+      "discipline": "Human interaction & autonomy",
+      "term": "Teleoperation",
+      "alias_text": "Remote operation",
+      "definition": "Control of a robot by a person through a remote interface.",
+      "example": "An operator uses a handheld controller to guide an arm through a camera feed.",
+      "related_ids": [
+        "G068",
+        "G083",
+        "G086"
+      ],
+      "reference_ids": [
+        "R040",
+        "R028"
+      ]
+    },
+    {
+      "id": "G083",
+      "discipline": "Human interaction & autonomy",
+      "term": "Shared Autonomy",
+      "alias_text": "",
+      "definition": "An arrangement in which a person and an autonomous system both contribute to action selection or control.",
+      "example": "The user steers toward an object while the robot refines the final approach.",
+      "related_ids": [
+        "G081",
+        "G082",
+        "G084",
+        "G085"
+      ],
+      "reference_ids": [
+        "R040",
+        "R041"
+      ]
+    },
+    {
+      "id": "G084",
+      "discipline": "Human interaction & autonomy",
+      "term": "Intent Inference",
+      "alias_text": "Goal inference",
+      "definition": "Estimating a person’s likely goal or intended action from available evidence.",
+      "example": "Use the direction of joystick motion to estimate which cup the operator wants.",
+      "related_ids": [
+        "G029",
+        "G083",
+        "G085",
+        "G089"
+      ],
+      "reference_ids": [
+        "R040"
+      ]
+    },
+    {
+      "id": "G085",
+      "discipline": "Human interaction & autonomy",
+      "term": "Control Arbitration",
+      "alias_text": "Arbitration",
+      "definition": "Choosing or combining commands from multiple control sources according to a decision rule.",
+      "example": "Decrease automated assistance when two candidate user goals remain equally likely.",
+      "related_ids": [
+        "G014",
+        "G083",
+        "G084",
+        "G086"
+      ],
+      "reference_ids": [
+        "R041"
+      ]
+    },
+    {
+      "id": "G086",
+      "discipline": "Human interaction & autonomy",
+      "term": "Human-in-the-Loop Learning",
+      "alias_text": "HITL learning",
+      "definition": "Learning in which a person supplies corrections, labels, demonstrations or evaluations during the learning process.",
+      "example": "An operator intervenes when a learned grasp policy begins to drift.",
+      "related_ids": [
+        "G066",
+        "G082",
+        "G085",
+        "G089"
+      ],
+      "reference_ids": [
+        "R028"
+      ]
+    },
+    {
+      "id": "G087",
+      "discipline": "Human interaction & autonomy",
+      "term": "Object Handover",
+      "alias_text": "Hand-off · Handover",
+      "definition": "A coordinated transfer of physical control of an object between agents.",
+      "example": "A robot waits for evidence of a stable human grip before releasing a tool.",
+      "related_ids": [
+        "G053",
+        "G056",
+        "G060",
+        "G081"
+      ],
+      "reference_ids": [
+        "R039"
+      ]
+    },
+    {
+      "id": "G088",
+      "discipline": "Human interaction & autonomy",
+      "term": "Robot Metacognition",
+      "alias_text": "Robotic metacognition",
+      "definition": "A robot’s ability to monitor and regulate aspects of its own reasoning, knowledge or performance.",
+      "example": "A robot assesses its confidence in a tool choice before attempting a task.",
+      "related_ids": [
+        "G028",
+        "G089"
+      ],
+      "reference_ids": [
+        "R042"
+      ]
+    },
+    {
+      "id": "G089",
+      "discipline": "Human interaction & autonomy",
+      "term": "Help Seeking",
+      "alias_text": "Help-seeking",
+      "definition": "A decision to request external assistance when the expected benefit warrants the interruption.",
+      "example": "Ask the operator to identify the correct drawer when visual cues are ambiguous.",
+      "related_ids": [
+        "G038",
+        "G076",
+        "G084",
+        "G086",
+        "G088"
+      ],
+      "reference_ids": [
+        "R043"
+      ]
+    },
+    {
+      "id": "G090",
+      "discipline": "Human interaction & autonomy",
+      "term": "Partially Observable Markov Decision Process",
+      "alias_text": "POMDP",
+      "definition": "A decision model with hidden Markov states, actions, transitions, observations and rewards that supports planning under uncertainty.",
+      "example": "A search robot updates its belief about an unseen object after each camera view.",
+      "related_ids": [
+        "G029",
+        "G062",
+        "G064"
+      ],
+      "reference_ids": [
+        "R015"
+      ]
+    },
+    {
+      "id": "G091",
+      "discipline": "Simulation & evaluation",
+      "term": "Sim-to-Real Transfer",
+      "alias_text": "Sim-to-real · Sim2Real",
+      "definition": "Applying a policy or capability developed in simulation to a physical robot.",
+      "example": "Train a grasp controller in simulation and evaluate it on a physical arm.",
+      "related_ids": [
+        "G092",
+        "G093",
+        "G094",
+        "G096"
+      ],
+      "reference_ids": [
+        "R044",
+        "R045"
+      ]
+    },
+    {
+      "id": "G092",
+      "discipline": "Simulation & evaluation",
+      "term": "Real-to-Sim",
+      "alias_text": "Real2Sim",
+      "definition": "Using measurements of a physical system to construct or update a simulation of it.",
+      "example": "Reconstruct the workcell geometry from measured camera and object poses.",
+      "related_ids": [
+        "G091",
+        "G095",
+        "G096"
+      ],
+      "reference_ids": [
+        "R046",
+        "R047"
+      ]
+    },
+    {
+      "id": "G093",
+      "discipline": "Simulation & evaluation",
+      "term": "Reality Gap",
+      "alias_text": "Sim-to-real gap",
+      "definition": "A discrepancy between simulated and physical behavior or observations that can affect transfer.",
+      "example": "A simulated object stays still while its physical counterpart slips under the same command.",
+      "related_ids": [
+        "G091",
+        "G094",
+        "G100"
+      ],
+      "reference_ids": [
+        "R044",
+        "R047"
+      ]
+    },
+    {
+      "id": "G094",
+      "discipline": "Simulation & evaluation",
+      "term": "Domain Randomization",
+      "alias_text": "",
+      "definition": "Varying selected properties of training environments to reduce reliance on any one configuration.",
+      "example": "Sample a range of friction coefficients and lighting conditions during training.",
+      "related_ids": [
+        "G065",
+        "G091",
+        "G093",
+        "G099"
+      ],
+      "reference_ids": [
+        "R044",
+        "R045"
+      ]
+    },
+    {
+      "id": "G095",
+      "discipline": "Simulation & evaluation",
+      "term": "System Identification",
+      "alias_text": "SysID",
+      "definition": "Inferring a dynamical model or its parameters from observed inputs and outputs.",
+      "example": "Estimate joint friction by comparing commanded torques with measured motion.",
+      "related_ids": [
+        "G013",
+        "G026",
+        "G030",
+        "G092",
+        "G096"
+      ],
+      "reference_ids": [
+        "R048"
+      ]
+    },
+    {
+      "id": "G096",
+      "discipline": "Simulation & evaluation",
+      "term": "Digital Twin",
+      "alias_text": "",
+      "definition": "A digital representation linked to a particular physical system and updated with relevant data for a defined use.",
+      "example": "Refresh a simulated workcell from measured object poses before testing a policy.",
+      "related_ids": [
+        "G091",
+        "G092",
+        "G095",
+        "G097"
+      ],
+      "reference_ids": [
+        "R047"
+      ]
+    },
+    {
+      "id": "G097",
+      "discipline": "Simulation & evaluation",
+      "term": "Benchmark",
+      "alias_text": "",
+      "definition": "A specified set of tasks, conditions, metrics and procedures for comparing systems.",
+      "example": "Compare two policies using the same initial scenes, time limits and scoring rule.",
+      "related_ids": [
+        "G096",
+        "G098",
+        "G099",
+        "G100"
+      ],
+      "reference_ids": [
+        "R049",
+        "R050"
+      ]
+    },
+    {
+      "id": "G098",
+      "discipline": "Simulation & evaluation",
+      "term": "Success Rate",
+      "alias_text": "",
+      "definition": "The fraction of evaluated trials meeting a stated success criterion under a defined protocol.",
+      "example": "If 17 of 20 eligible trials succeed, the observed success rate is 85%.",
+      "related_ids": [
+        "G064",
+        "G079",
+        "G097",
+        "G100"
+      ],
+      "reference_ids": [
+        "R049",
+        "R029"
+      ]
+    },
+    {
+      "id": "G099",
+      "discipline": "Simulation & evaluation",
+      "term": "Generalization",
+      "alias_text": "",
+      "definition": "The ability to perform on cases outside the specific examples used for training.",
+      "example": "Test a learned grasp on unseen object shapes while keeping the scoring rule fixed.",
+      "related_ids": [
+        "G061",
+        "G067",
+        "G094",
+        "G097",
+        "G100"
+      ],
+      "reference_ids": [
+        "R029"
+      ]
+    },
+    {
+      "id": "G100",
+      "discipline": "Simulation & evaluation",
+      "term": "Robustness",
+      "alias_text": "",
+      "definition": "The extent to which a system maintains performance under specified disturbances or changes.",
+      "example": "Report how success varies with camera noise at three predefined levels.",
+      "related_ids": [
+        "G028",
+        "G093",
+        "G097",
+        "G098",
+        "G099"
+      ],
+      "reference_ids": [
+        "R050"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R001",
+      "label": "Lynch & Park · Modern Robotics, chapters 2–13",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/"
+    },
+    {
+      "id": "R002",
+      "label": "The MIT Humanoid Robot",
+      "url": "https://arxiv.org/abs/2104.09025"
+    },
+    {
+      "id": "R003",
+      "label": "Tedrake · Underactuated Robotics",
+      "url": "https://underactuated.mit.edu/"
+    },
+    {
+      "id": "R004",
+      "label": "Tedrake · Output Feedback",
+      "url": "https://underactuated.mit.edu/output_feedback.html"
+    },
+    {
+      "id": "R005",
+      "label": "Tedrake · Manipulator Control",
+      "url": "https://manipulation.csail.mit.edu/force.html"
+    },
+    {
+      "id": "R006",
+      "label": "Nonlinear Model Predictive Control for Robust Bipedal Locomotion",
+      "url": "https://arxiv.org/abs/1902.06770"
+    },
+    {
+      "id": "R007",
+      "label": "Humanoid Locomotion and Manipulation",
+      "url": "https://arxiv.org/abs/2501.02116"
+    },
+    {
+      "id": "R008",
+      "label": "Very High Frequency Interpolation for Direct Torque Control",
+      "url": "https://arxiv.org/abs/2509.24175"
+    },
+    {
+      "id": "R009",
+      "label": "Body Models in Humans and Robots",
+      "url": "https://arxiv.org/abs/2201.08319"
+    },
+    {
+      "id": "R010",
+      "label": "Body schema or the body as its own best model",
+      "url": "https://arxiv.org/abs/2206.02438"
+    },
+    {
+      "id": "R011",
+      "label": "Tedrake · Robotic Manipulation",
+      "url": "https://manipulation.csail.mit.edu/"
+    },
+    {
+      "id": "R012",
+      "label": "ROS · robot_localization state estimation",
+      "url": "https://docs.ros.org/en/lunar/api/robot_localization/html/_downloads/robot_localization_ias13_revised.pdf"
+    },
+    {
+      "id": "R013",
+      "label": "Introduction to Robotics and Perception · Localization",
+      "url": "https://www.roboticsbook.org/S44_logistics_perception.html"
+    },
+    {
+      "id": "R014",
+      "label": "Introduction to Robotics and Perception · SLAM",
+      "url": "https://www.roboticsbook.org/S64_driving_perception.html"
+    },
+    {
+      "id": "R015",
+      "label": "Partially Observable Markov Decision Processes in Robotics",
+      "url": "https://arxiv.org/abs/2209.10342"
+    },
+    {
+      "id": "R016",
+      "label": "OpenCV · Camera Calibration",
+      "url": "https://docs.opencv.org/4.13.0/dc/dbb/tutorial_py_calibration.html"
+    },
+    {
+      "id": "R017",
+      "label": "OpenCV · Depth Map from Stereo Images",
+      "url": "https://docs.opencv.org/4.5.3/dd/d53/tutorial_py_depthmap.html"
+    },
+    {
+      "id": "R018",
+      "label": "Open3D · Global registration",
+      "url": "https://www.open3d.org/docs/latest/tutorial/pipelines/global_registration.html"
+    },
+    {
+      "id": "R019",
+      "label": "OA-NBV · Occlusion-Aware Next-Best-View Planning",
+      "url": "https://arxiv.org/abs/2603.11072"
+    },
+    {
+      "id": "R020",
+      "label": "Actively Mapping Industrial Structures",
+      "url": "https://arxiv.org/abs/2002.09710"
+    },
+    {
+      "id": "R021",
+      "label": "MoveIt · Motion Planning",
+      "url": "https://moveit.picknik.ai/main/doc/concepts/motion_planning.html"
+    },
+    {
+      "id": "R022",
+      "label": "LocoManiLab",
+      "url": "https://arxiv.org/abs/2610.30876"
+    },
+    {
+      "id": "R023",
+      "label": "FORTE · Tactile Force and Slip Sensing",
+      "url": "https://arxiv.org/abs/2506.18960"
+    },
+    {
+      "id": "R024",
+      "label": "In-Hand Object-Dynamics Inference using Tactile Fingertips",
+      "url": "https://arxiv.org/abs/2003.13165"
+    },
+    {
+      "id": "R025",
+      "label": "ForceLab",
+      "url": "https://arxiv.org/abs/2612.28978"
+    },
+    {
+      "id": "R026",
+      "label": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+      "url": "https://arxiv.org/abs/2304.13705"
+    },
+    {
+      "id": "R027",
+      "label": "OpenAI · Key Concepts in RL",
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html"
+    },
+    {
+      "id": "R028",
+      "label": "Human-in-the-Loop Imitation Learning using Remote Teleoperation",
+      "url": "https://arxiv.org/abs/2012.06733"
+    },
+    {
+      "id": "R029",
+      "label": "How Generalizable Is My Behavior Cloning Policy?",
+      "url": "https://arxiv.org/abs/2405.05439"
+    },
+    {
+      "id": "R030",
+      "label": "Diffusion Policy",
+      "url": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+      "id": "R031",
+      "label": "A Survey of Embodied AI",
+      "url": "https://arxiv.org/abs/2103.04918"
+    },
+    {
+      "id": "R032",
+      "label": "OpenVLA",
+      "url": "https://arxiv.org/abs/2406.09246"
+    },
+    {
+      "id": "R033",
+      "label": "World Models",
+      "url": "https://arxiv.org/abs/1803.10122"
+    },
+    {
+      "id": "R034",
+      "label": "World Action Models · The Next Frontier in Embodied AI",
+      "url": "https://arxiv.org/abs/2605.12090"
+    },
+    {
+      "id": "R035",
+      "label": "WAMology",
+      "url": "https://arxiv.org/abs/2612.29375"
+    },
+    {
+      "id": "R036",
+      "label": "FutureDuet",
+      "url": "https://arxiv.org/abs/2609.34362"
+    },
+    {
+      "id": "R037",
+      "label": "Can Action-Free Vision Mislead World-Action Models?",
+      "url": "https://arxiv.org/abs/2612.30659"
+    },
+    {
+      "id": "R038",
+      "label": "Phillip Isola · Robot-Use Agents",
+      "url": "https://web.mit.edu/phillipi/www/writing/robot-use-agents.html"
+    },
+    {
+      "id": "R039",
+      "label": "Object Handovers · A Review for Robotics",
+      "url": "https://arxiv.org/abs/2007.12952"
+    },
+    {
+      "id": "R040",
+      "label": "Shared Autonomy via Hindsight Optimization for Teleoperation and Teaming",
+      "url": "https://arxiv.org/abs/1706.00155"
+    },
+    {
+      "id": "R041",
+      "label": "Learning Arbitration for Shared Autonomy",
+      "url": "https://arxiv.org/abs/1906.12280"
+    },
+    {
+      "id": "R042",
+      "label": "Robot Metacognition · Decision Making with Confidence for Tool Invention",
+      "url": "https://arxiv.org/abs/2511.16390"
+    },
+    {
+      "id": "R043",
+      "label": "Learning When to Ask for Help",
+      "url": "https://arxiv.org/abs/2305.16502"
+    },
+    {
+      "id": "R044",
+      "label": "Sim-to-Real Transfer of Robotic Control with Dynamics Randomization",
+      "url": "https://arxiv.org/abs/1710.06537"
+    },
+    {
+      "id": "R045",
+      "label": "Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World",
+      "url": "https://arxiv.org/abs/1703.06907"
+    },
+    {
+      "id": "R046",
+      "label": "Reconciling Reality through Simulation",
+      "url": "https://arxiv.org/abs/2403.03949"
+    },
+    {
+      "id": "R047",
+      "label": "Real-is-Sim · Dynamic Digital Twin",
+      "url": "https://arxiv.org/abs/2504.03597"
+    },
+    {
+      "id": "R048",
+      "label": "Physically-Consistent Parameter Identification of Robots in Contact",
+      "url": "https://arxiv.org/abs/2409.09850"
+    },
+    {
+      "id": "R049",
+      "label": "Evaluating Real-World Robot Manipulation Policies in Simulation",
+      "url": "https://arxiv.org/abs/2405.05941"
+    },
+    {
+      "id": "R050",
+      "label": "LIBERO-Pro2.0",
+      "url": "https://arxiv.org/abs/2610.24587"
+    }
+  ]
+}
