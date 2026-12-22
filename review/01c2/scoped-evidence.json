@@ -1,0 +1,799 @@
+{
+  "receipt": {
+    "milestone": "GLOSSARY-01C.2",
+    "date": "2026-12-22",
+    "parent_commit": "7ae122ada8d6b72efbcf1276897ea2d097cda637",
+    "parent_packet_blob": "fe6b0ea46998c2ff7100749ff847f8a548ce5a5d",
+    "prior_review_blob": "6a9338b0fbd8c7c28065341a11e6d1bfce1b6994",
+    "corpus_blob": "1e0f1df02a3d65cc04a606ba61ca5026c5ba3b7e",
+    "review_mode": "first_party_evidence_and_scoped_adjudication_preparation",
+    "independent_return_status": "not_received",
+    "publication_authorized": false,
+    "summary": {
+      "claims_total": 100,
+      "baseline_coverage": {
+        "direct_partial": 19,
+        "direct_core": 23,
+        "unlocated": 53,
+        "indexed_only": 5
+      },
+      "combined_coverage": {
+        "direct_core": 36,
+        "direct_partial": 22,
+        "unlocated": 37,
+        "indexed_only": 5
+      },
+      "newly_located": 16,
+      "additional_observations": 26,
+      "supplemented_terms": 23,
+      "first_batch_terms": 10,
+      "first_batch_example_refinements": 5,
+      "independent_returns_received": 0,
+      "definitions_approved": 0,
+      "edges_admitted": 0,
+      "routes_admitted": 0
+    },
+    "limitations": [
+      "No independent review or owner admission has been received; GitHub conversation and formal reviews inspected for PRs #1–#3.",
+      "The additional evidence is from bounded transcripts/course-note sections, not a comprehensive paper review.",
+      "The first cohort is a proposed review scope, not approval of any definition, alias, example, or route.",
+      "An evidence record is not a rights clearance. All rights, owners and publication gates remain pending."
+    ]
+  },
+  "evidence_overlay": [
+    {
+      "claim_id": "D-G001",
+      "term_id": "G001",
+      "definition": "A part of a robot treated as a single rigid body in a kinematic model.",
+      "baseline_status": "direct_partial",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-1-degrees-of-freedom-of-a-rigid-body/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§2.1 transcript, opening rigid-body model",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "The treatment models a robot as a connected collection of rigid links.",
+          "limitation": "This is a rigid-body abstraction, not a claim that physical components cannot deform.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G002",
+      "term_id": "G002",
+      "definition": "A connection between links that constrains their relative motion.",
+      "baseline_status": "direct_core",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-2-degrees-of-freedom-of-a-robot/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§2.2 transcript, revolute and prismatic examples",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "Joints limit permissible relative motion; the revolute example leaves one rotational freedom.",
+          "limitation": "This evidence concerns kinematic joints, not every compliant coupling.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G003",
+      "term_id": "G003",
+      "definition": "An independent coordinate required locally to specify a system's configuration under its kinematic constraints.",
+      "baseline_status": "direct_partial",
+      "combined_status": "direct_partial",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-1-degrees-of-freedom-of-a-rigid-body/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§2.1 transcript, configuration-space dimension and spatial rigid-body example",
+          "access": "direct_html_transcript",
+          "assessment": "partial",
+          "observation": "The number of independent local configuration parameters determines dimension; a free spatial rigid body has six.",
+          "limitation": "A degree of freedom is not inherently a globally valid coordinate.",
+          "observed_on": "2026-12-22"
+        },
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-3-2-configuration-space-representation/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§2.3.2 transcript, explicit and implicit representations",
+          "access": "direct_html_transcript",
+          "assessment": "partial",
+          "observation": "A minimum-coordinate parameterization and a constrained redundant representation can describe the same manifold.",
+          "limitation": "Coordinate singularities and singular configurations require separate treatment.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G004",
+      "term_id": "G004",
+      "definition": "A coordinate system consisting of an origin and ordered basis axes, used to express positions, directions and orientations.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/3-2-1-rotation-matrices-part-1-of-2/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§3.2.1 transcript, unit axes expressed in another frame",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "The orientation of one frame is specified relative to another by its basis directions.",
+          "limitation": "The source uses right-handed orthonormal spatial frames.",
+          "observed_on": "2026-12-22"
+        },
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/3-3-1-homogeneous-transformation-matrices/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§3.3.1 transcript, position of frame origin and orientation",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "A spatial frame is located by its origin and oriented basis relative to a reference frame.",
+          "limitation": "A homogeneous transform is one representation, not the definition of all coordinate systems.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G005",
+      "term_id": "G005",
+      "definition": "The position and orientation of a body relative to a reference frame.",
+      "baseline_status": "direct_partial",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/3-3-1-homogeneous-transformation-matrices/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§3.3.1 transcript, body configuration and frame transformation",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "A rigid-body configuration combines translational location and rotational orientation relative to a chosen frame.",
+          "limitation": "Scope the entry to rigid-body pose; conventions for orientation coordinates vary.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G006",
+      "term_id": "G006",
+      "definition": "The set of all possible robot configurations under the chosen kinematic constraints.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-1-degrees-of-freedom-of-a-rigid-body/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§2.1 transcript, configuration and C-space; two-joint example",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "The complete configuration set is represented as a space; the two-angle example has a torus topology for unrestricted rotations.",
+          "limitation": "Joint constraints and obstacle-free subsets must not be conflated.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G007",
+      "term_id": "G007",
+      "definition": "The set of end-effector positions or poses a robot can reach under stated constraints.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-5-task-space-and-workspace/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§2.5 transcript, workspace and dexterous workspace",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "Workspace characterizes end-effector reachability; it may be expressed as positions alone or include orientation.",
+          "limitation": "A reachable pose is not a guarantee of a feasible approach path.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G008",
+      "term_id": "G008",
+      "definition": "The mapping from joint coordinates to the pose of a link or tool.",
+      "baseline_status": "direct_core",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/4-1-1-product-of-exponentials-formula-in-the-space-frame/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§4.1.1 transcript, frame mapping and three-joint example",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "An open-chain model maps joint coordinates to the tool transform in the chosen base frame.",
+          "limitation": "Encoder readings require calibration, coordinate conversion and the correct model; floating-base state may be necessary.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G009",
+      "term_id": "G009",
+      "definition": "The problem of finding configurations that realize a requested pose or spatial constraint.",
+      "baseline_status": "direct_core",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/6-2-numerical-inverse-kinematics-part-1-of-2/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§6.2 transcript, target residual and two roots",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "Inverse kinematics seeks joint coordinates satisfying a desired tool configuration; multiple roots can occur.",
+          "limitation": "The source addresses a pose target; other spatial constraints and admissibility need explicit modeling.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G010",
+      "term_id": "G010",
+      "definition": "A configuration-dependent linear map from generalized joint velocities to a specified task-space velocity.",
+      "baseline_status": "direct_core",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-1-1-space-jacobian/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§5.1.1 transcript, velocity mapping and column interpretation",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "A configuration-dependent matrix maps joint rates to a chosen task velocity, including the spatial twist example.",
+          "limitation": "The chosen task coordinates/frame matter; singularity does not imply all task directions require large rates.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G011",
+      "term_id": "G011",
+      "definition": "A device that converts supplied energy into mechanical motion or effort.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_partial",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-9-actuation-gearing-and-friction/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§8.9 transcript, actuator types and motor/gearhead example",
+          "access": "direct_html_transcript",
+          "assessment": "partial",
+          "observation": "Electric, hydraulic and pneumatic actuation provide forces or torques through mechanical systems.",
+          "limitation": "The text illustrates energy conversion but does not state a universal device definition.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G012",
+      "term_id": "G012",
+      "definition": "A moment of force about a point or axis, usually expressed in newton metres.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_partial",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/3-4-wrenches/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§3.4 transcript, moment generated by an applied force",
+          "access": "direct_html_transcript",
+          "assessment": "partial",
+          "observation": "The force moment about a frame origin is the cross product of its lever arm and force.",
+          "limitation": "SI unit statement needs an independent units reference; free couples are not limited to one applied force.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G013",
+      "term_id": "G013",
+      "definition": "The relationships among motion, inertia and applied forces or torques in a robot.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-5-forward-dynamics-of-open-chains/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§8.5 transcript, inertia matrix and forward dynamics equation",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "Joint accelerations are computed from inertia, velocity terms, gravity and applied torques/wrenches.",
+          "limitation": "This example assumes the stated rigid-body dynamic model.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G014",
+      "term_id": "G014",
+      "definition": "Control that uses measured or estimated output or state to update commands.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-3-motion-control-with-velocity-inputs-part-1-of-3/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§11.3 transcript, open-loop versus proportional feedback",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "Measured position changes the velocity command through the feedback error.",
+          "limitation": "The example is position feedback; estimated-state and output feedback are broader variants.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G015",
+      "term_id": "G015",
+      "definition": "A control contribution computed from references, models or known disturbances without relying on the current feedback error.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-3-motion-control-with-velocity-inputs-part-1-of-3/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§11.3 transcript, desired joint velocity without feedback",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "The desired velocity alone can generate an open-loop command.",
+          "limitation": "A feedforward term can coexist with feedback.",
+          "observed_on": "2026-12-22"
+        },
+        {
+          "source_id": "R005",
+          "url": "https://manipulation.csail.mit.edu/force.html",
+          "edition": "MIT online course notes; observed 2026-12-22; mutable working text",
+          "locator": "Indirect force control, mass-spring-damper example",
+          "access": "direct_html_course_notes",
+          "assessment": "core",
+          "observation": "Gravity cancellation supplies a model-based contribution alongside proportional-derivative feedback.",
+          "limitation": "Specific compensation example, not every feedforward strategy.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G016",
+      "term_id": "G016",
+      "definition": "Feedback that combines terms based on current error, accumulated error and the rate of error change.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-4-motion-control-with-torque-or-force-inputs-part-1-of-3/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§11.4 transcript, PID formula and P/PI/PD variants",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "A conventional PID law combines weighted error, integral and derivative terms.",
+          "limitation": "Implementation variants may disable, filter or discretize terms.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G017",
+      "term_id": "G017",
+      "definition": "Control that aims to realize a specified dynamic relationship between motion and interaction forces or torques.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R005",
+          "url": "https://manipulation.csail.mit.edu/force.html",
+          "edition": "MIT online course notes; observed 2026-12-22; mutable working text",
+          "locator": "Indirect force control, spring-mass-damper equation and stiffness distinction",
+          "access": "direct_html_course_notes",
+          "assessment": "core",
+          "observation": "A controller can shape the dynamic response to interaction forces by specifying effective stiffness, damping and inertia.",
+          "limitation": "The intended response is not a guarantee of stable contact for arbitrary environments.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G018",
+      "term_id": "G018",
+      "definition": "A control method that repeatedly solves a finite-horizon model-based optimization problem, applies an initial portion of the solution and replans using updated information.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R003",
+          "url": "https://underactuated.mit.edu/trajopt.html",
+          "edition": "MIT online course notes; observed 2026-12-22; mutable working text",
+          "locator": "Model-Predictive Control; Receding-horizon MPC",
+          "access": "direct_html_course_notes",
+          "assessment": "core",
+          "observation": "The controller solves from the current state, applies an initial action, then recomputes over a moving finite horizon.",
+          "limitation": "Receding-horizon control is not a universal feasibility or stability guarantee.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G023",
+      "term_id": "G023",
+      "definition": "A sensor that converts linear or angular motion into signals from which position or displacement can be inferred.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_partial",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-9-actuation-gearing-and-friction/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§8.9 transcript, motor encoder example",
+          "access": "direct_html_transcript",
+          "assessment": "partial",
+          "observation": "An angular encoder measures motor rotation for position estimation.",
+          "limitation": "Linear encoders and different signal representations need additional evidence.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G027",
+      "term_id": "G027",
+      "definition": "Estimating relative motion by accumulating incremental motion measurements over time.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_partial",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-4-odometry/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§13.4 transcript, wheel rotations and incremental integration",
+          "access": "direct_html_transcript",
+          "assessment": "partial",
+          "observation": "Wheel motion measurements are integrated to estimate successive chassis configurations.",
+          "limitation": "Wheel odometry is one modality; visual and inertial variants require separate evidence.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G042",
+      "term_id": "G042",
+      "definition": "A geometric sequence or curve of configurations with no prescribed timing.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/9-1-and-9-2-point-to-point-trajectories-part-1-of-2/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§9.1–9.2 transcript, path parameter versus time scaling",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "A geometric configuration-space curve may be specified separately from its timing.",
+          "limitation": "Parameterization is not necessarily temporal; feasibility is a separate constraint.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G043",
+      "term_id": "G043",
+      "definition": "A time-indexed specification of states or configurations, sometimes paired with control inputs.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_partial",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/9-1-and-9-2-point-to-point-trajectories-part-1-of-2/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§9.1–9.2 transcript, configuration as a function of time",
+          "access": "direct_html_transcript",
+          "assessment": "partial",
+          "observation": "A trajectory assigns configurations to time and can be generated by timing a path.",
+          "limitation": "Optional paired controls and more general state trajectories require additional evidence.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    },
+    {
+      "claim_id": "D-G045",
+      "term_id": "G045",
+      "definition": "Planning that explores a space by drawing samples and testing feasible connections between them.",
+      "baseline_status": "unlocated",
+      "combined_status": "direct_core",
+      "evidence": [
+        {
+          "source_id": "R001",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-5-sampling-methods-for-motion-planning-part-2-of-2/",
+          "edition": "Modern Robotics, Cambridge University Press 2017; online companion transcript observed 2026-12-22",
+          "locator": "§10.5 transcript, RRT sampling, local connection and collision test",
+          "access": "direct_html_transcript",
+          "assessment": "core",
+          "observation": "A sampling-based planner expands a search structure through sampled configurations or states and feasible connections.",
+          "limitation": "Random sampling is not required in every variant; guarantees depend on assumptions.",
+          "observed_on": "2026-12-22"
+        }
+      ],
+      "review_scope": "first_party_bounded_evidence",
+      "scientific_acceptance": "not_approved"
+    }
+  ],
+  "first_batch": {
+    "id": "MECH-KIN-001",
+    "scope": "definition_alias_example",
+    "entries": [
+      {
+        "entry_id": "D-G001",
+        "term_id": "G001",
+        "term": "Link",
+        "definition": "A part of a robot treated as a single rigid body in a kinematic model.",
+        "alias_text": "",
+        "historical_example": "Model the upper arm as one link between shoulder and elbow.",
+        "candidate_example": "Model the upper arm as one link between shoulder and elbow.",
+        "alias_review": "No alias in the historical record.",
+        "example_review": "Illustration is consistent with the rigid-link model; it is not a measurement of a specific robot.",
+        "limitations": "Bound the concept to rigid-body kinematics.",
+        "definition_changed": false,
+        "example_changed": false,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      },
+      {
+        "entry_id": "D-G002",
+        "term_id": "G002",
+        "term": "Joint",
+        "definition": "A connection between links that constrains their relative motion.",
+        "alias_text": "",
+        "historical_example": "A revolute elbow allows rotation about one axis.",
+        "candidate_example": "A revolute elbow allows rotation about one axis.",
+        "alias_review": "No alias in the historical record.",
+        "example_review": "A revolute joint provides one relative rotational freedom; elbow is an illustration, not a claim that every elbow uses that joint architecture.",
+        "limitations": "Distinguish permitted relative motion from actual actuation.",
+        "definition_changed": false,
+        "example_changed": false,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      },
+      {
+        "entry_id": "D-G003",
+        "term_id": "G003",
+        "term": "Degree of Freedom",
+        "definition": "An independent coordinate required locally to specify a system's configuration under its kinematic constraints.",
+        "alias_text": "DoF",
+        "historical_example": "A freely moving rigid body in three dimensions has six degrees of freedom.",
+        "candidate_example": "A freely moving rigid body in three dimensions has six degrees of freedom.",
+        "alias_review": "DoF is an abbreviation, not a new identity.",
+        "example_review": "The six-dimensional rigid-body example is supported by §2.1.",
+        "limitations": "Independent reviewer should distinguish local coordinates, mobility, and redundant parameterizations.",
+        "definition_changed": false,
+        "example_changed": false,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      },
+      {
+        "entry_id": "D-G004",
+        "term_id": "G004",
+        "term": "Reference Frame",
+        "definition": "A coordinate system consisting of an origin and ordered basis axes, used to express positions, directions and orientations.",
+        "alias_text": "Coordinate frame",
+        "historical_example": "Transform the camera coordinates of a cup into the robot base frame before reaching.",
+        "candidate_example": "With a known camera-to-base transform, express the cup position measured in camera coordinates in the robot base frame.",
+        "alias_review": "Coordinate frame is a scoped lexical synonym in the rigid-body context.",
+        "example_review": "Camera-to-base transformation requires a known calibrated relative transform.",
+        "limitations": "Explicit origin, basis, orientation and coordinate convention.",
+        "definition_changed": false,
+        "example_changed": true,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      },
+      {
+        "entry_id": "D-G005",
+        "term_id": "G005",
+        "term": "Pose",
+        "definition": "The position and orientation of a body relative to a reference frame.",
+        "alias_text": "",
+        "historical_example": "Two gripper poses can share a position but differ by a quarter turn.",
+        "candidate_example": "Two gripper poses can share a position but differ by a quarter turn.",
+        "alias_review": "No alias in the historical record.",
+        "example_review": "Identical position with different orientation is consistent with the representation.",
+        "limitations": "A pose is not just a position; scope is rigid-body pose.",
+        "definition_changed": false,
+        "example_changed": false,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      },
+      {
+        "entry_id": "D-G006",
+        "term_id": "G006",
+        "term": "Configuration Space",
+        "definition": "The set of all possible robot configurations under the chosen kinematic constraints.",
+        "alias_text": "C-space",
+        "historical_example": "Each point for a two-joint planar arm encodes a pair of joint angles.",
+        "candidate_example": "Each point for a two-joint planar arm encodes a pair of joint angles.",
+        "alias_review": "C-space is a conventional abbreviation for configuration space.",
+        "example_review": "A two-revolute-joint planar model can use two angular coordinates; joint ranges restrict the domain.",
+        "limitations": "Keep obstacle-free space and workspace distinct.",
+        "definition_changed": false,
+        "example_changed": false,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      },
+      {
+        "entry_id": "D-G007",
+        "term_id": "G007",
+        "term": "Workspace",
+        "definition": "The set of end-effector positions or poses a robot can reach under stated constraints.",
+        "alias_text": "",
+        "historical_example": "A shelf lies inside the position workspace, but a vertical approach may still be impossible.",
+        "candidate_example": "A point may be reachable by a gripper at one orientation but not at another orientation under the same joint limits.",
+        "alias_review": "No alias in the historical record.",
+        "example_review": "Original shelf example conflates a position reachable at some orientation with approach-path feasibility.",
+        "limitations": "Review revised example rather than assert a feasible approach.",
+        "definition_changed": false,
+        "example_changed": true,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      },
+      {
+        "entry_id": "D-G008",
+        "term_id": "G008",
+        "term": "Forward Kinematics",
+        "definition": "The mapping from joint coordinates to the pose of a link or tool.",
+        "alias_text": "FK",
+        "historical_example": "Use six encoder readings to compute the gripper pose.",
+        "candidate_example": "For a fixed-base six-joint arm, use calibrated joint coordinates and its kinematic model to compute the gripper pose relative to the base.",
+        "alias_review": "FK is a conventional abbreviation.",
+        "example_review": "Six raw encoder readings alone are not sufficient: calibrated coordinates and a specified kinematic model are needed.",
+        "limitations": "Scope model, calibration and reference frame.",
+        "definition_changed": false,
+        "example_changed": true,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      },
+      {
+        "entry_id": "D-G009",
+        "term_id": "G009",
+        "term": "Inverse Kinematics",
+        "definition": "The problem of finding configurations that realize a requested pose or spatial constraint.",
+        "alias_text": "IK",
+        "historical_example": "An arm may reach the same target with the elbow above or below the wrist.",
+        "candidate_example": "For a planar two-joint arm, a reachable target can have two distinct joint configurations under suitable joint limits.",
+        "alias_review": "IK is a conventional abbreviation.",
+        "example_review": "Multiple configurations are possible; elbow-above/below is geometry dependent and not guaranteed.",
+        "limitations": "Review feasibility and multiplicity, not a universal guarantee.",
+        "definition_changed": false,
+        "example_changed": true,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      },
+      {
+        "entry_id": "D-G010",
+        "term_id": "G010",
+        "term": "Jacobian",
+        "definition": "A configuration-dependent linear map from generalized joint velocities to a specified task-space velocity.",
+        "alias_text": "Robot Jacobian",
+        "historical_example": "Near a singularity, a small tool velocity may require large joint rates.",
+        "candidate_example": "Near a kinematic singularity, some desired tool-velocity directions may require large joint rates or become unattainable.",
+        "alias_review": "Robot Jacobian is a scope-qualified label; mathematical Jacobian is broader.",
+        "example_review": "Large rates near a singularity apply to some velocity directions, not all.",
+        "limitations": "Verify task coordinates, rank and direction.",
+        "definition_changed": false,
+        "example_changed": true,
+        "review_state": "candidate_only",
+        "independent_review": "not_received",
+        "owner_decision": "pending",
+        "rights_status": "pending",
+        "publication_status": "draft_only"
+      }
+    ]
+  },
+  "relation_notes": [
+    {
+      "edge_id": "P001",
+      "state": "additional_core_evidence_candidate",
+      "evidence_claim_id": "D-G016",
+      "note": "Modern Robotics §11.4 describes PID as a feedback law; still require independent review of the exact hierarchy."
+    },
+    {
+      "edge_id": "P008",
+      "state": "additional_core_evidence_candidate",
+      "evidence_claim_id": "D-G042",
+      "note": "Modern Robotics §9.1–9.2 distinguishes path and trajectory; time assignment can relate them, not logical disjointness."
+    }
+  ],
+  "canonical_authority": {
+    "state": "pending",
+    "admitted_routes": 0,
+    "note": "Preserve all six 01C.1 authority records. No new public metadata verification, canonical allocation or owner acknowledgement in this milestone."
+  }
+}
