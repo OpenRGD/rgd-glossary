@@ -10,11 +10,16 @@ This repository proposes semantic custody of concept IDs, relationships and scie
 
 See [review inventory and scope](review/README.md), [semantic contract](contracts/semantic-contract.v0.1.json) and [acceptance gates](governance/01C-REVIEW-GATE.md). Source identity and per-entry editorial review do not confer scientific or publication approval.
 
+## Claim evidence and authority packet (01C.1)
+
+See [review packet](review/01c1/README.md) and [independent reviewer brief](review/01c1/REVIEWER-BRIEF.md). No independent return, scientific approval, canonical admission or publication is claimed.
+
 ## Offline validation
 
 ```sh
 python3 scripts/validate.py
 python3 -m scripts.validate_review
+python3 -m scripts.validate_claim_evidence
 python3 -m unittest discover -s tests -v
 ```
 
