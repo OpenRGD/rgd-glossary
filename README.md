@@ -14,12 +14,17 @@ See [review inventory and scope](review/README.md), [semantic contract](contract
 
 See [review packet](review/01c1/README.md) and [independent reviewer brief](review/01c1/REVIEWER-BRIEF.md). No independent return, scientific approval, canonical admission or publication is claimed.
 
+## Scoped evidence and reconciliation (01C.2)
+
+See [first cohort packet](review/01c2/README.md) and [review request](review/01c2/REVIEW-REQUEST.md). No independent return, scientific admission, rights clearance or publication authorization has been received.
+
 ## Offline validation
 
 ```sh
 python3 scripts/validate.py
 python3 -m scripts.validate_review
 python3 -m scripts.validate_claim_evidence
+python3 -m scripts.validate_scoped_review
 python3 -m unittest discover -s tests -v
 ```
 

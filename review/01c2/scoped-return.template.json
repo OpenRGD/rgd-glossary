@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "parent_commit": "7ae122ada8d6b72efbcf1276897ea2d097cda637",
+  "packet_commit": null,
+  "packet_blob": null,
+  "batch_id": "MECH-KIN-001",
+  "reviewer": {
+    "type": null,
+    "identity": null,
+    "version": null,
+    "independence_disclosure": null
+  },
+  "review_date": null,
+  "reviewed": [],
+  "unreviewed_ids": [
+    "D-G001",
+    "D-G002",
+    "D-G003",
+    "D-G004",
+    "D-G005",
+    "D-G006",
+    "D-G007",
+    "D-G008",
+    "D-G009",
+    "D-G010"
+  ],
+  "publication_authorized": false
+}

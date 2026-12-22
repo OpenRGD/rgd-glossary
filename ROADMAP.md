@@ -6,7 +6,8 @@
 | 01B | Bootstrap and exact corpus reconciliation | structural tests and owner review |
 | 01C | Scientific review and semantic contracts | source-level evidence, rights, identity and typed edges |
 | 01C.1 | Claim evidence and canonical authority review packet | bounded evidence and independent return requested; no admission |
-| 01C.2 | Independent return reconciliation and scoped acceptance | actual reviewer returns, evidence, rights, owner acknowledgements |
+| 01C.2 | Evidence extension and scoped review reconciliation | first cohort prepared; no independent return or admission |
+| 01C.3 | First cohort independent return and owner adjudication | exact return reconciliation, rights and owner decision |
 | 01D | Shared CMS admission | canonical owner/consumer agreement, no parallel CMS |
 | 01E | Public frontend and knowledge explorer | routes, accessibility, semantic navigation, preview |
 | 01F | SEO/GEO and machine-readable delivery | canonical ownership, sitemap, JSON-LD, SKOS/export QA |
