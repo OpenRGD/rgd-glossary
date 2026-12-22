@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Glossary locale record — candidate interchange, not live CMS contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "concept_id",
+    "source_revision_sha256",
+    "locale",
+    "preferred_label",
+    "aliases",
+    "definition",
+    "example",
+    "limitations",
+    "reference_ids",
+    "translator",
+    "translation_revision_sha256",
+    "status",
+    "reviews",
+    "rights_status",
+    "owner_admission",
+    "publication_authorized"
+  ],
+  "properties": {
+    "concept_id": {
+      "type": "string",
+      "pattern": "^G[0-9]{3,}$"
+    },
+    "source_revision_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "locale": {
+      "enum": [
+        "it",
+        "es",
+        "fr",
+        "de",
+        "pt-BR",
+        "zh-Hans",
+        "ja",
+        "ko",
+        "ar",
+        "hi",
+        "id",
+        "zh-Hant"
+      ]
+    },
+    "preferred_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "example": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reference_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^R[0-9]{3,}$"
+      }
+    },
+    "translator": {
+      "type": "string",
+      "minLength": 1
+    },
+    "translation_revision_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "under_review",
+        "reviewed",
+        "stale",
+        "withdrawn"
+      ]
+    },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reviewer",
+          "role",
+          "translation_revision_sha256",
+          "source_revision_sha256",
+          "disposition",
+          "evidence_note"
+        ],
+        "properties": {
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "enum": [
+              "linguistic",
+              "scientific"
+            ]
+          },
+          "translation_revision_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "source_revision_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "disposition": {
+            "enum": [
+              "accept_candidate",
+              "revise",
+              "hold",
+              "reject"
+            ]
+          },
+          "evidence_note": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "rights_status": {
+      "enum": [
+        "pending",
+        "cleared_candidate"
+      ]
+    },
+    "owner_admission": {
+      "const": false
+    },
+    "publication_authorized": {
+      "const": false
+    }
+  }
+}
